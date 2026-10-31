@@ -1,0 +1,840 @@
+1417:0x00049778: -recv key cmd status work 
+1461:0x00049bd8: -avrcp btn 0x%x, %d
+1637:0x0004b1a0: keyManager_send_alarm_msg_to_presenter
+1638:0x0004b1c7: watch_key_work_process
+1639:0x0004b1de: watch_key_back_light_off_process
+1640:0x0004b1ff: watch_key_pv_sync_process
+1641:0x0004b219: watch_key_sleep_wait_process
+1642:0x0004b236: watch_key_sleep_process
+1650:0x0004b2c0: key_audio_volume_nv_read
+1662:0x0004b3bf: keyrec
+1667:0x0004b3fe: -key sleep stimer  
+1674:0x0004b4b6: /dev/key_onoff
+1675:0x0004b4c5: -open /dev/key_onoff failed! ...
+1677:0x0004b508: -keyp->run_status= %02x, id = %02x, event = %02x 
+1678:0x0004b53c: -key status is idle 
+1679:0x0004b554: -key id is key light
+1680:0x0004b56c: -key status is work 
+1681:0x0004b584: -key id onoff key 
+1682:0x0004b59a: -onoff key press ! 
+1684:0x0004b5d1: -onoff key short release status to backlight 
+1685:0x0004b602: -onoff key long start  
+1686:0x0004b61d: -onoff key long release  
+1687:0x0004b63a: -onoff key long press  
+1688:0x0004b655: -%s onoff key event false %d!
+1689:0x0004b675: -key id power key 
+1690:0x0004b68b: -power key press status to poweroff 
+1692:0x0004b6d0: -power key press status to backlight 
+1693:0x0004b6f9: -power key alarm0 event status to poweroff 
+1694:0x0004b728: -power key short release 
+1695:0x0004b745: -power key long start status to poweroff  
+1696:0x0004b773: -power key long release  
+1697:0x0004b790: -power key long press  
+1698:0x0004b7ab: -%s power_key_event false %d!
+1700:0x0004b7d4: -key id volume_up key 
+1701:0x0004b7ee: -volume_up key press Vol+
+1702:0x0004b80b: -volume_up key short release Vol+
+1703:0x0004b830: -volume_up key long en Vol+
+1704:0x0004b84f: -volume_up key long press Vol+
+1705:0x0004b871: -%s volume_up_key_event false %d!
+1707:0x0004b8ae: -key id volume_down key 
+1708:0x0004b8ca: -volume_up key press Vol-
+1709:0x0004b8e7: -volume_down key short release Vol-
+1710:0x0004b90e: -volume_down key long en Vol-
+1711:0x0004b92f: -volume_down key long press Vol-
+1712:0x0004b953: -%s volume_down_key_event false %d!
+1713:0x0004b979: -key id sd_detect key 
+1714:0x0004b993: -key id sleep key - work 
+1715:0x0004b9ad: -key id pvsync key  
+1716:0x0004b9c2: -%s can not find key_id %x 
+1717:0x0004b9e0: -key status is back light off
+1718:0x0004ba01: -onoff key short release status to work 
+1721:0x0004ba5a: -power key alarm0 event 
+1723:0x0004ba8b: -key id pvsync key.
+1724:0x0004baa1: -pvsync key status to pvsync
+1725:0x0004bac1: -pre/next key 
+1726:0x0004bad0: -key id record key 
+1727:0x0004bae7: -key manager status backlight off can not find key_id %d!
+1728:0x0004bb23: -key status is pv sync
+1729:0x0004bb3d: -onoff key short release status to work
+1730:0x0004bb68: -power key press status to poweroff (pvsync) 
+1731:0x0004bb99: -power key alarm0
+1732:0x0004bbae: -key id sleep key - sync 
+1733:0x0004bbc8: -pvsync key short release status to backlight 
+1734:0x0004bbfa: -sync -- ignore key id: %d
+1735:0x0004bc18: -key manager status sync can not find key_id %d!
+1736:0x0004bc4b: -key status is sleep wait
+1737:0x0004bc68: -power key alarm0 event
+1738:0x0004bc83: -key id volume_up 
+1739:0x0004bc99: -watch_key_sleep_wait_process volume_up_key_event false %d!
+1740:0x0004bcd7: -key id volume_down 
+1741:0x0004bcef: -watch_key_sleep_wait_process volume_down_key_event false %d!
+1742:0x0004bd2f: -watch_key_sleep_wait_process can not find key_id %d!
+1743:0x0004bd67: -key status is sleep 
+1744:0x0004bd80: -key id key onoff %x 
+1745:0x0004bd99: -WATCH_KEY_ALARMX status to poweroff
+1749:0x0004be22: -key id key power 
+1750:0x0004be38: -power key press  
+1752:0x0004be7a: -power key long start  
+1753:0x0004be95: -power key long release ! 
+1754:0x0004beb3: -power key long press ! 
+1755:0x0004becf: -watch_key_sleep_process power_key_event false %d!
+1756:0x0004bf04: -watch_key_sleep_process can not find key_id %d!
+1757:0x0004bf37: -key status is WakeUp 
+1758:0x0004bf51: -watch_key_wake_up_process volume_up_key_event false %d!
+1759:0x0004bf8c: -watch_key_wake_up_process volume_down_key_event false %d!
+1760:0x0004bfc9: -watch_key_wake_up_process can not find key_id %d!
+1761:0x0004bffe: -key status is poweroff ! 
+1762:0x0004c01b: -watch_key_manager can not find run_status %d!
+1763:0x0004c04c: -watch_key_sendMsgTo_task send queue error !
+1764:0x0004c07b: -media rcv key 
+1853:0x0004c9eb: pstr_key_set_view_volume
+1879:0x0004cc21: page10_set_view_label
+1881:0x0004cc4c: page10_scr_process
+1882:0x0004cc5f: page10_btn_process
+1894:0x0004cd7f: page11_scr_process
+1895:0x0004cd92: page11_btn_process
+1900:0x0004cdfa: page12_set_view_label
+1901:0x0004ce10: page12_scr_process
+1903:0x0004ce37: page12_btn_process
+1911:0x0004cee1: page13_scr_process
+1912:0x0004cef4: page13_btn_process
+1913:0x0004cf07: page13_label_process
+1919:0x0004cf88: page14_scr_process
+1920:0x0004cf9b: page14_btn_process
+1923:0x0004cfd4: page15_scr_process
+1924:0x0004cfe7: page15_btn_process
+1927:0x0004d020: page16_scr_process
+1928:0x0004d033: page16_btn_process
+1931:0x0004d06c: page17_scr_process
+1932:0x0004d07f: page17_btnm_process
+1935:0x0004d0bc: page18_scr_process
+1936:0x0004d0cf: page18_btn_process
+1948:0x0004d1ac: page19_set_view_label
+1949:0x0004d1c2: page19_scr_process
+1951:0x0004d1e9: page19_btn_process
+1956:0x0004d267: page2_set_view_label
+1957:0x0004d27c: page2_scr_process
+1958:0x0004d28e: page2_btn_process
+1970:0x0004d389: page20_scr_process
+1994:0x0004d55c: page21_set_view_label
+1995:0x0004d572: page21_scr_process
+1997:0x0004d599: page21_btn_process
+2002:0x0004d615: page22_scr_process
+2013:0x0004d6e1: page23_scr_process
+2014:0x0004d6f4: page23_btn_process
+2024:0x0004d7ec: page24_scr_process
+2025:0x0004d7ff: page24_btn_process
+2031:0x0004d873: -page24_btn_process no ctrl_grp: %d 
+2038:0x0004d91c: page25_scr_process
+2039:0x0004d92f: page25_btn_process
+2063:0x0004dbcf: -switch to LCD ON mode to display info.
+2083:0x0004de22: page26_show_station_label
+2084:0x0004de3c: page26_show_tips_label
+2085:0x0004de53: page26_show_freq_label
+2087:0x0004de7d: page26_scr_process
+2088:0x0004de90: page26_btnm_process
+2092:0x0004dedf: page27_scr_process
+2093:0x0004def2: page27_btn_process
+2099:0x0004df6a: page28_scr_process
+2100:0x0004df7d: page28_btn_process
+2104:0x0004dfcb: page29_set_view_label
+2105:0x0004dfe1: page29_set_list_label
+2106:0x0004dff7: page29_scr_process
+2107:0x0004e00a: page29_btn_process
+2114:0x0004e08d: page3_set_view_label
+2115:0x0004e0a2: page3_scr_process
+2117:0x0004e0c7: page3_btn_process
+2130:0x0004e214: page30_scr_process
+2131:0x0004e227: page30_btn_process
+2135:0x0004e27c: page31_scr_process
+2136:0x0004e28f: page31_btn_process
+2140:0x0004e2e4: page32_scr_process
+2141:0x0004e2f7: page32_btn_process
+2145:0x0004e34b: page33_btn_process
+2151:0x0004e3c8: page34_set_view_label
+2152:0x0004e3de: page34_scr_process
+2153:0x0004e3f1: page34_label_process
+2156:0x0004e434: page34_btn_process
+2162:0x0004e4aa: -long pressed
+2178:0x0004e636: page35_scr_process
+2179:0x0004e649: page35_btn_process
+2236:0x0004ec3d: page4_scr_process
+2237:0x0004ec4f: page4_btn_process
+2238:0x0004ec61: page4_btnm_process
+2253:0x0004ed44: -long pressed 
+2254:0x0004ed55: -%s long pressed no ctrl_id: %d 
+2255:0x0004ed78: -long pressed repeat 
+2257:0x0004edaa: -%s long pressed repeat no ctrl_id: %d 
+2260:0x0004ee00: keynext
+2261:0x0004ee08: keyprev
+2262:0x0004ee10: keyrelease
+2265:0x0004ee40: page40_scr_process
+2266:0x0004ee53: page40_btn_process
+2271:0x0004eeb9: page41_scr_process
+2272:0x0004eecc: page41_btn_process
+2276:0x0004ef1e: page42_scr_process
+2277:0x0004ef31: page42_btn_process
+2280:0x0004ef6a: page43_set_view_label
+2282:0x0004ef9c: page43_scr_process
+2283:0x0004efaf: page43_btn_process
+2290:0x0004f086: page44_scr_process
+2291:0x0004f099: page44_btn_process
+2294:0x0004f0d2: page45_set_view_label
+2296:0x0004f0ff: page45_scr_process
+2297:0x0004f112: page45_btn_process
+2301:0x0004f15d: page46_set_view_btn
+2302:0x0004f171: page46_scr_process
+2303:0x0004f184: page46_btn_process
+2307:0x0004f1d4: page47_scr_process
+2308:0x0004f1e7: page47_btn_process
+2313:0x0004f243: page48_scr_process
+2314:0x0004f256: page48_btn_process
+2319:0x0004f2f3: page49_scr_process
+2320:0x0004f306: page49_btn_process
+2323:0x0004f33f: page5_set_view_label
+2325:0x0004f368: page5_scr_process
+2326:0x0004f37a: page5_btn_process
+2333:0x0004f3ee: page51_set_view_label
+2334:0x0004f404: page51_scr_process
+2335:0x0004f417: page51_btn_process
+2341:0x0004f475: page55_scr_process
+2342:0x0004f488: page55_btnm_process
+2345:0x0004f4d1: page56_scr_process
+2346:0x0004f4e4: page56_btn_process
+2351:0x0004f546: -%s DICT_READ_BTN_PLAY %d 
+2352:0x0004f563: -%s DICT_READ_BTN_PRE %d 
+2353:0x0004f57f: -%s DICT_READ_BTN_NEXT %d 
+2356:0x0004f5c9: page6_set_view_label
+2357:0x0004f5de: page6_scr_process
+2359:0x0004f603: page6_btn_process
+2367:0x0004f6c3: page60_scr_process
+2368:0x0004f6d6: page60_btn_process
+2372:0x0004f726: page68_scr_process
+2373:0x0004f739: page68_btn_process
+2376:0x0004f772: page69_btn_process
+2382:0x0004f7eb: page7_set_view_label
+2383:0x0004f800: page7_scr_process
+2385:0x0004f825: page7_btn_process
+2395:0x0004f911: page70_btn_process
+2396:0x0004f924: page70_key_process
+2406:0x0004f9fd: page77_scr_process
+2407:0x0004fa10: page77_btn_process
+2413:0x0004facc: page78_scr_process
+2414:0x0004fadf: page78_btn_process
+2419:0x0004fb3a: page79_scr_process
+2420:0x0004fb4d: page79_btn_process
+2423:0x0004fb86: page8_set_view_label
+2425:0x0004fbb1: page8_scr_process
+2426:0x0004fbc3: page8_btn_process
+2434:0x0004fc60: page81_scr_process
+2435:0x0004fc73: page81_btn_process
+2439:0x0004fcc4: page9_scr_process
+2440:0x0004fcd6: page9_btn_process
+2472:0x00050003: _presenter_key_analysis
+2478:0x000500a3: pstr_backpage_pop
+2489:0x00050155: pstr_show_screen_clock
+2494:0x000501bf: screen_clock_stimer
+2495:0x000501d3: screen_clock_stimer_sp
+2504:0x00050319: -%s : %d register screen stimer. 
+2511:0x000503bc: -%s event_cb NULL 
+2515:0x00050428: -%s : %d unregister screen stimer when show usb option. 
+2517:0x00050475: keyfreq
+2529:0x0005055d: - %s: %d rcv key = %d 
+2537:0x00050638: -One-key record mode, ignore timing record.
+2539:0x00050683: -KEY_CMD_REC_SAVE_TO_PLAY:curr_page=%d, current record <%d>
+2541:0x000506dd: -presenter rcv key cmd type: %x,volume: %d 
+2606:0x000517bf: Bogus input colorspace
+2633:0x00051b57: Input file read error
+2639:0x00051c35: Empty input file
+2640:0x00051c46: Premature end of input file
+2705:0x000525b6: JFIF extension marker: JPEG-compressed thumbnail image, length %u
+2888:0x0005505c: Screen Saver
+2891:0x000550a0: Screen Saver Time
+3789:0x00059e6b: Key light
+3798:0x00059f4d: volume_bar_key_event_cb
+3806:0x0005a07f: -touch mask off
+3809:0x0005a0c7: -touch mask on
+3819:0x0005ac00: page_top_layer_event_reply
+3820:0x0005ac1b: page_sys_layer_event_reply
+3821:0x0005ac36: view_page_msg_analysis
+3828:0x0005acc6: view_page_create
+3830:0x0005ace7: -keyp->value: %d keyp->out_type: %d 
+3837:0x0005ad85: -view rcv group key but cmd type %d error 
+8165:0x000cbf98: page_alarm_cycle_event_cb
+8166:0x000cbfb2: page_alarm_cycle_create
+8167:0x000cbfca: page_alarm_cycle_scr_process
+8168:0x000cbfe7: page_alarm_cycle_btn_process
+8169:0x000cc004: page_alarm_cycle_label_process
+8170:0x000cc023: page_alarm_cycle_event_reply
+8171:0x000cc040: -%s btn: %d NULL 
+8173:0x000cc06b: -%s page_p malloc failed 
+8174:0x000cc08b: -%s page_p NULL 
+8177:0x000cc0cf: -%s label: %d NULL 
+8179:0x000cc0fc: page_alarm_menu_event_cb
+8180:0x000cc115: page_alarm_menu_create
+8181:0x000cc12c: page_alarm_menu_scr_process
+8182:0x000cc148: page_alarm_menu_btn_process
+8183:0x000cc164: page_alarm_menu_label_process
+8184:0x000cc182: page_alarm_menu_mbox_process
+8185:0x000cc19f: page_alarm_menu_event_reply
+8186:0x000cc1bb: page_alarm_play_event_cb
+8187:0x000cc1d4: page_alarm_play_create
+8188:0x000cc1eb: page_alarm_btn_play_process
+8189:0x000cc207: page_alarm_play_event_reply
+8190:0x000cc223: -%s btn_play NULL 
+8192:0x000cc244: page_alarm_time_event_cb
+8193:0x000cc25d: page_alarm_time_create
+8194:0x000cc274: page_alarm_time_scr_process
+8195:0x000cc290: page_alarm_time_btn_process
+8196:0x000cc2ac: page_alarm_time_label_process
+8197:0x000cc2ca: page_alarm_time_event_reply
+8205:0x000cc393: page_bt_menu_event_cb
+8206:0x000cc3a9: page_bt_menu_touch_event_cb
+8207:0x000cc3c5: page_bt_menu_option_del
+8208:0x000cc3dd: page_bt_menu_option_event_cb
+8209:0x000cc3fa: page_bt_menu_create
+8210:0x000cc40e: page_bt_menu_scr_process
+8211:0x000cc427: page_bt_menu_btn_process
+8212:0x000cc440: page_bt_menu_label_process
+8213:0x000cc45b: page_bt_menu_paired_list_process
+8214:0x000cc47c: page_bt_menu_search_list_process
+8215:0x000cc49d: page_bt_menu_anim_process
+8216:0x000cc4b7: page_bt_menu_mbox_process
+8217:0x000cc4d1: page_bt_menu_event_reply
+8218:0x000cc4ea: -%s btn0 
+8225:0x000cc5a5: -%s btn1 
+8226:0x000cc5b1: -%s btn2 
+8227:0x000cc5bd: -%s btn3 
+8228:0x000cc5c9: -%s btn_search 
+8234:0x000cc638: page_dict_input_event_cb
+8235:0x000cc651: page_dict_input_create
+8236:0x000cc668: page_dict_input_btnm_process
+8237:0x000cc685: page_dict_input_scr_process
+8238:0x000cc6a1: page_dict_input_event_reply
+8239:0x000cc6bd: -%s page_p malloc err 
+8242:0x000cc709: page_dict_play_event_cb
+8243:0x000cc721: page_dict_play_create
+8244:0x000cc737: page_dict_play_label_process
+8245:0x000cc754: page_dict_play_scr_process
+8246:0x000cc76f: page_dict_play_event_reply
+8247:0x000cc78a: page_ebook_bg_event_cb
+8248:0x000cc7a1: page_ebook_bg_create
+8249:0x000cc7b6: page_ebook_bg_scr_process
+8250:0x000cc7d0: page_ebook_bg_btn_process
+8251:0x000cc7ea: page_ebook_bg_label_process
+8252:0x000cc806: page_ebook_bg_event_reply
+8253:0x000cc820: page_ebook_input_event_cb
+8254:0x000cc83a: page_ebook_input_create
+8255:0x000cc852: page_ebook_input_scr_process
+8256:0x000cc86f: page_ebook_input_btnm_process
+8257:0x000cc88d: page_ebook_input_event_reply
+8259:0x000cc913: page_ebook_list_event_cb
+8260:0x000cc92c: page_ebook_list_create
+8261:0x000cc943: page_ebook_list_scr_process
+8262:0x000cc95f: page_ebook_list_btn_process
+8263:0x000cc97b: page_ebook_list_label_process
+8264:0x000cc999: page_ebook_list_event_reply
+8266:0x000cc9d9: -%s no btnm_id: %d 
+8267:0x000cc9ef: page_ebook_mark_event_cb
+8268:0x000cca08: page_ebook_mark_create
+8269:0x000cca1f: page_ebook_mark_scr_process
+8270:0x000cca3b: page_ebook_mark_btn_process
+8271:0x000cca57: page_ebook_mark_label_process
+8272:0x000cca75: page_ebook_mark_mbox_process
+8273:0x000cca92: page_ebook_mark_event_reply
+8274:0x000ccab2: page_ebook_read_event_cb
+8275:0x000ccacb: page_ebook_read_create
+8276:0x000ccae2: page_ebook_read_scr_process
+8277:0x000ccafe: page_ebook_read_btn_process
+8278:0x000ccb1a: page_ebook_read_label_process
+8279:0x000ccb38: page_ebook_read_anim_process
+8280:0x000ccb55: page_ebook_read_event_reply
+8283:0x000ccb97: page_ebook_set_event_cb
+8284:0x000ccbaf: page_ebook_set_create
+8285:0x000ccbc5: page_ebook_set_scr_process
+8286:0x000ccbe0: page_ebook_set_btn_process
+8287:0x000ccbfb: page_ebook_set_label_process
+8288:0x000ccc18: page_ebook_set_event_reply
+8290:0x000ccc4a: page_ebook_time_event_cb
+8291:0x000ccc63: page_ebook_time_create
+8292:0x000ccc7a: page_ebook_time_scr_process
+8293:0x000ccc96: page_ebook_time_btn_process
+8294:0x000cccb2: page_ebook_time_label_process
+8295:0x000cccd0: page_ebook_time_event_reply
+8299:0x000ccd97: page_fm_band_event_cb
+8300:0x000ccdad: page_fm_band_create
+8301:0x000ccdc1: page_fm_band_scr_process
+8302:0x000ccdda: page_fm_band_btn_process
+8303:0x000ccdf3: page_fm_band_event_reply
+8304:0x000cce0c: page_fm_play_event_cb
+8305:0x000cce22: page_fm_play_create
+8306:0x000cce36: page_fm_play_scr_process
+8307:0x000cce4f: page_fm_play_label_process
+8308:0x000cce6a: page_fm_play_event_reply
+8312:0x000ccedc: page_fm_preset_event_cb
+8313:0x000ccef4: page_fm_preset_create
+8314:0x000ccf0a: page_fm_preset_scr_process
+8315:0x000ccf25: page_fm_preset_btn_process
+8316:0x000ccf40: page_fm_preset_mbox_process
+8317:0x000ccf5c: page_fm_preset_event_reply
+8321:0x000ccfb7: page_fm_set_event_cb
+8322:0x000ccfcc: page_fm_set_create
+8323:0x000ccfdf: page_fm_set_scr_process
+8324:0x000ccff7: page_fm_set_btn_process
+8325:0x000cd00f: page_fm_set_mbox_process
+8326:0x000cd028: page_fm_set_event_reply
+8329:0x000cd064: page_folder_list_event_cb
+8330:0x000cd07e: page_folder_list_create
+8331:0x000cd096: page_folder_list_scr_process
+8332:0x000cd0b3: page_folder_list_btn_process
+8333:0x000cd0d0: page_folder_list_label_process
+8334:0x000cd0ef: page_folder_list_mbox_process
+8335:0x000cd10d: page_folder_list_event_reply
+8336:0x000cd13e: -%s  btnm_id: %d 
+8337:0x000cd152: page_expand_home_event_cb
+8338:0x000cd16c: page_expand_home_create
+8339:0x000cd184: page_expand_home_scr_process
+8340:0x000cd1a1: page_expand_home_img_process
+8341:0x000cd1be: page_expand_home_label_process
+8342:0x000cd1dd: page_expand_home_event_reply
+8346:0x000cd239: page_home_touch_event_cb
+8347:0x000cd252: page_home_create
+8348:0x000cd263: page_home_scr_process
+8349:0x000cd279: page_home_img_process
+8350:0x000cd28f: page_home_label_process
+8351:0x000cd2a7: page_home_event_reply
+8353:0x000cd2cb: page_music_album_event_cb
+8354:0x000cd2e5: page_music_album_create
+8355:0x000cd2fd: page_music_album_scr_process
+8356:0x000cd31a: page_music_album_btn_process
+8357:0x000cd337: page_music_album_label_process
+8358:0x000cd356: page_music_album_event_reply
+8359:0x000cd377: page_music_artist_event_cb
+8360:0x000cd392: page_music_artist_create
+8361:0x000cd3ab: page_music_artist_scr_process
+8362:0x000cd3c9: page_music_artist_btn_process
+8363:0x000cd3e7: page_music_artist_label_process
+8364:0x000cd407: page_music_artist_event_reply
+8365:0x000cd429: page_music_eq_event_cb
+8366:0x000cd440: page_music_eq_create
+8367:0x000cd455: page_music_eq_scr_process
+8368:0x000cd46f: page_music_eq_btn_process
+8369:0x000cd489: page_music_eq_label_process
+8370:0x000cd4a5: page_music_eq_event_reply
+8372:0x000cd4d9: page_music_loop_event_cb
+8373:0x000cd4f2: page_music_loop_create
+8374:0x000cd509: page_music_loop_scr_process
+8375:0x000cd525: page_music_loop_btn_process
+8376:0x000cd541: page_music_loop_label_process
+8377:0x000cd55f: page_music_loop_event_reply
+8378:0x000cd57b: page_music_mark_event_cb
+8379:0x000cd594: page_music_mark_create
+8380:0x000cd5ab: page_music_mark_scr_process
+8381:0x000cd5c7: page_music_mark_btn_process
+8382:0x000cd5e3: page_music_mark_label_process
+8383:0x000cd601: page_music_mark_mbox_process
+8384:0x000cd61e: page_music_mark_event_reply
+8385:0x000cd63a: page_music_menu_event_cb
+8386:0x000cd653: page_music_menu_create
+8387:0x000cd66a: page_music_menu_scr_process
+8388:0x000cd686: page_music_menu_btn_process
+8389:0x000cd6a2: page_music_menu_label_process
+8390:0x000cd6c0: page_music_menu_event_reply
+8391:0x000cd6dc: page_music_play_event_cb
+8392:0x000cd6f5: page_music_play_create
+8393:0x000cd70c: page_music_play_scr_process
+8394:0x000cd728: page_music_play_label_process
+8395:0x000cd746: page_music_play_event_reply
+8420:0x000cd89b: -guiv set loopmode input para = %d error !!
+8422:0x000cd8d9: -guiv set love input para = %d error !!
+8423:0x000cd903: -btnm play rev val: %d
+8426:0x000cd92b: -guiv set music_set_play input para = %d error !!
+8427:0x000cd95f: -music play page, unknown btnm id %d, u32val %d
+8428:0x000cd991: page_music_set_event_cb
+8429:0x000cd9a9: page_music_set_create
+8430:0x000cd9bf: page_music_set_scr_process
+8431:0x000cd9da: page_music_set_btn_process
+8432:0x000cd9f5: page_music_set_label_process
+8433:0x000cda12: page_music_set_mbox_process
+8434:0x000cda2e: page_music_set_event_reply
+8436:0x000cda61: page_music_song_event_cb
+8437:0x000cda7a: page_music_song_create
+8438:0x000cda91: page_music_song_scr_process
+8439:0x000cdaad: page_music_song_btn_process
+8440:0x000cdac9: page_music_song_label_process
+8441:0x000cdae7: page_music_song_event_reply
+8443:0x000cdb2a: page_music_speed_event_cb
+8444:0x000cdb44: page_music_speed_create
+8445:0x000cdb5c: page_music_speed_scr_process
+8446:0x000cdb79: page_music_speed_btn_process
+8447:0x000cdb96: page_music_speed_lable_process
+8448:0x000cdbb5: page_music_speed_event_reply
+8452:0x000cdc4f: page_pict_list_event_cb
+8453:0x000cdc67: page_pict_list_create
+8454:0x000cdc7d: page_pict_list_scr_process
+8455:0x000cdc98: page_pict_list_btn_process
+8456:0x000cdcb3: page_pict_list_label_process
+8457:0x000cdcd0: page_pict_list_event_reply
+8458:0x000cdceb: page_pict_play_event_cb
+8459:0x000cdd03: page_pict_play_create
+8460:0x000cdd19: page_pict_play_scr_process
+8461:0x000cdd34: page_pict_play_event_reply
+8462:0x000cdd4f: page_call_come_btn_process
+8463:0x000cdd6a: page_call_come_label_process
+8464:0x000cdd87: page_call_come_event_reply
+8465:0x000cdda2: -%s btn_answer 
+8466:0x000cddb4: -%s btn_reject 
+8467:0x000cddc6: page_call_on_btn_process
+8468:0x000cdddf: page_call_on_label_process
+8469:0x000cddfa: page_call_on_event_reply
+8475:0x000cde60: page_record_menu_event_cb
+8476:0x000cde7a: page_record_menu_create
+8477:0x000cde92: page_record_menu_scr_process
+8478:0x000cdeaf: page_record_menu_btn_process
+8479:0x000cdecc: page_record_menu_label_process
+8480:0x000cdeeb: page_record_menu_event_reply
+8485:0x000cdf5b: page_record_time_event_cb
+8486:0x000cdf75: page_record_time_touch_event_cb
+8487:0x000cdf95: page_record_time_create
+8488:0x000cdfad: page_record_time_scr_process
+8489:0x000cdfca: page_record_time_btn_process
+8490:0x000cdfe7: page_record_time_event_reply
+8494:0x000ce04c: -%s no page_p->selected: %d 
+8496:0x000ce07e: -%s page_p->selected: %d 
+8498:0x000ce0a5: page_record_work_event_cb
+8499:0x000ce0bf: page_record_work_create
+8500:0x000ce0d7: page_record_work_scr_process
+8501:0x000ce0f4: page_record_btn_play_process
+8502:0x000ce111: page_record_work_label_process
+8503:0x000ce130: page_record_work_mbox_process
+8504:0x000ce14e: page_record_work_event_reply
+8505:0x000ce17b: page_screen_clock_event_cb
+8506:0x000ce196: page_screen_clock_release
+8507:0x000ce1b0: page_screen_clock_create
+8509:0x000ce1da: page_date_time_event_cb
+8510:0x000ce1f2: page_date_time_create
+8511:0x000ce208: page_date_time_scr_process
+8512:0x000ce223: page_date_time_btn_process
+8513:0x000ce23e: page_date_time_label_process
+8514:0x000ce25b: page_date_time_event_reply
+8515:0x000ce276: page_device_info_event_cb
+8516:0x000ce290: page_device_info_create
+8517:0x000ce2a8: page_device_info_scr_process
+8518:0x000ce2c5: page_device_info_btn_process
+8519:0x000ce2e2: page_device_info_label_process
+8520:0x000ce301: page_device_info_event_reply
+8521:0x000ce31e: -%s LV_KEY_LP_ENTER 
+8522:0x000ce335: page_lang_option_event_cb
+8523:0x000ce34f: page_lang_option_create
+8524:0x000ce367: page_lang_option_scr_process
+8525:0x000ce384: page_lang_option_btn_process
+8526:0x000ce3a1: page_lang_option_label_process
+8527:0x000ce3c0: page_lang_option_event_reply
+8530:0x000ce409: page_pass_input_event_cb
+8531:0x000ce422: page_pass_input_create
+8532:0x000ce439: page_pass_input_scr_process
+8533:0x000ce455: page_pass_input_btn_process
+8534:0x000ce471: page_pass_input_lable_process
+8535:0x000ce48f: page_pass_input_event_reply
+8537:0x000ce4c8: -%s page_p  NULL 
+8538:0x000ce538: page_pass_menu_event_cb
+8539:0x000ce550: page_pass_menu_create
+8540:0x000ce566: page_pass_menu_scr_process
+8541:0x000ce581: page_pass_menu_btn_process
+8542:0x000ce59c: page_pass_menu_label_process
+8543:0x000ce5b9: page_pass_menu_event_reply
+8544:0x000ce5d4: page_scrsaver_time_event_cb
+8545:0x000ce5f0: page_scrsaver_time_create
+8546:0x000ce60a: page_scrsaver_time_scr_process
+8547:0x000ce629: page_scrsaver_time_btn_process
+8548:0x000ce648: page_scrsaver_time_lable_process
+8549:0x000ce669: page_scrsaver_time_event_reply
+8551:0x000ce6b5: page_set_bright_event_cb
+8552:0x000ce6ce: page_set_bright_create
+8553:0x000ce6e5: page_set_bright_scr_process
+8554:0x000ce701: page_set_bright_btn_process
+8555:0x000ce71d: page_set_bright_lable_process
+8556:0x000ce73b: page_set_bright_event_reply
+8558:0x000ce781: page_set_date_event_cb
+8559:0x000ce798: page_set_date_create
+8560:0x000ce7ad: page_set_date_scr_process
+8561:0x000ce7c7: page_set_date_btn_process
+8562:0x000ce7e1: page_set_date_label_process
+8563:0x000ce7fd: page_set_date_event_reply
+8565:0x000ce83f: page_set_idleshut_event_cb
+8566:0x000ce85a: page_set_idleshut_create
+8567:0x000ce873: page_set_idleshut_scr_process
+8568:0x000ce891: page_set_idleshut_btn_process
+8569:0x000ce8af: page_set_idleshut_label_process
+8570:0x000ce8cf: page_set_idleshut_roller_process
+8571:0x000ce8f0: page_set_idleshut_event_reply
+8573:0x000ce92a: page_set_idleshut_time_event_cb
+8574:0x000ce94a: page_set_idleshut_time_create
+8575:0x000ce968: page_set_idleshut_time_scr_process
+8576:0x000ce98b: page_set_idleshut_time_btn_process
+8577:0x000ce9ae: page_set_idleshut_time_lable_process
+8578:0x000ce9d3: page_set_idleshut_time_event_reply
+8580:0x000cea27: page_set_lang_event_cb
+8581:0x000cea3e: page_set_lang_create
+8582:0x000cea53: page_set_lang_scr_process
+8583:0x000cea6d: page_set_lang_btn_process
+8584:0x000cea87: page_set_lang_label_process
+8585:0x000ceaa3: page_set_lang_event_reply
+8586:0x000ceabd: page_set_menu_event_cb
+8587:0x000cead4: page_set_menu_create
+8588:0x000ceae9: page_set_menu_scr_process
+8589:0x000ceb03: page_set_menu_btn_process
+8590:0x000ceb1d: page_set_menu_label_process
+8591:0x000ceb39: page_set_menu_mbox_process
+8592:0x000ceb54: page_set_menu_event_reply
+8593:0x000ceb6e: page_set_offscr_event_cb
+8594:0x000ceb87: page_set_offscr_create
+8595:0x000ceb9e: page_set_offscr_scr_process
+8596:0x000cebba: page_set_offscr_btn_process
+8597:0x000cebd6: page_set_offscr_label_process
+8598:0x000cebf4: page_set_offscr_event_reply
+8599:0x000cec10: page_set_offscr_time_event_cb
+8600:0x000cec2e: page_set_offscr_time_create
+8601:0x000cec4a: page_set_offscr_time_scr_process
+8602:0x000cec6b: page_set_offscr_time_btn_process
+8603:0x000cec8c: page_set_offscr_time_lable_process
+8604:0x000cecaf: page_set_offscr_time_event_reply
+8606:0x000cecff: page_set_speaker_event_cb
+8607:0x000ced19: page_set_speaker_create
+8608:0x000ced31: page_set_speaker_scr_process
+8609:0x000ced4e: page_set_speaker_btn_process
+8610:0x000ced6b: page_set_speaker_label_process
+8611:0x000ced8a: page_set_speaker_event_reply
+8612:0x000ceda7: page_set_time_event_cb
+8613:0x000cedbe: page_set_time_create
+8614:0x000cedd3: page_set_time_scr_process
+8615:0x000ceded: page_set_time_btn_process
+8616:0x000cee07: page_set_time_label_process
+8617:0x000cee23: page_set_time_event_reply
+8619:0x000cee65: page_set_timershut_event_cb
+8620:0x000cee81: page_set_timershut_create
+8621:0x000cee9b: page_set_timershut_scr_process
+8622:0x000ceeba: page_set_timershut_btn_process
+8623:0x000ceed9: page_set_timershut_label_process
+8624:0x000ceefa: page_set_timershut_roller_process
+8625:0x000cef1c: page_set_timershut_event_reply
+8626:0x000cef3b: page_set_timershut_time_event_cb
+8627:0x000cef5c: page_set_timershut_time_create
+8628:0x000cef7b: page_set_timershut_time_scr_process
+8629:0x000cef9f: page_set_timershut_time_btn_process
+8630:0x000cefc3: page_set_timershut_time_lable_process
+8631:0x000cefe9: page_set_timershut_time_event_reply
+8633:0x000cf03f: page_storage_info_event_cb
+8634:0x000cf05a: page_storage_info_create
+8635:0x000cf073: page_storage_info_scr_process
+8636:0x000cf091: page_storage_info_btn_process
+8637:0x000cf0af: page_storage_info_label_process
+8638:0x000cf0cf: page_storage_info_event_reply
+8639:0x000cf0ed: page_video_list_event_cb
+8640:0x000cf106: page_video_list_create
+8641:0x000cf11d: page_video_list_scr_process
+8642:0x000cf139: page_video_list_btn_process
+8643:0x000cf155: page_video_list_label_process
+8644:0x000cf173: page_video_list_event_reply
+8645:0x000cf18f: page_video_play_event_cb
+8646:0x000cf1a8: page_video_play_create
+8647:0x000cf1bf: page_video_play_scr_process
+8648:0x000cf1db: page_video_play_event_reply
+8690:0x000cf5b6: database_add_event_cb
+8991:0x000d147e: -pmu event power key press 
+8992:0x000d149c: -pmu event power key press error 
+8993:0x000d14c0: -pmu event power key release 
+8994:0x000d14e0: -pmu event power key release error 
+8995:0x000d1506: -pmu event power key long press 
+8996:0x000d1529: -pmu event power key long press error 
+9082:0x000d1de2: lv_disp_get_scr_act
+9083:0x000d1df6: lv_disp_get_scr_prev
+9084:0x000d1e0b: lv_disp_get_layer_top
+9085:0x000d1e21: lv_disp_get_layer_sys
+9086:0x000d1e37: lv_layer_sys: no display registered to get its sys. layer
+9087:0x000d1e71: lv_layer_top: no display registered to get its top layer
+9088:0x000d1eaa: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_disp.c
+9089:0x000d1ed9: no display registered to get its active screen
+9090:0x000d1f08: no display registered to get its previous screen
+9091:0x000d1f39: lv_obj_add_event_cb
+9092:0x000d1f4d: lv_obj_remove_event_cb
+9093:0x000d1f64: lv_obj_remove_all_event_cb
+9094:0x000d1f7f: lv_event_get_indev
+9095:0x000d1f92: lv_event_set_ext_draw_size
+9097:0x000d1fd2: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_event.c
+9100:0x000d2032: Asserted at expression: %s (%s)
+9101:0x000d2052: lv_group_create
+9102:0x000d2062: lv_group_add_obj
+9104:0x000d2080: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_group.c
+9108:0x000d20e3: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_indev.c
+9109:0x000d2113: lv_indev_get_read_timer: indev was NULL
+9114:0x000d21cf: btn_points is NULL
+9115:0x000d21e2: lv_obj_allocate_spec_attr
+9116:0x000d21fc: lv_init
+9117:0x000d2204: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_obj.c
+9118:0x000d2232: lv_init: already inited
+9120:0x000d2280: lv_obj_class_create_obj
+9121:0x000d2298: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_obj_class.c
+9122:0x000d22cc: No display created to so far. No place to assign the new screen
+9123:0x000d230c: lv_layout_register
+9124:0x000d231f: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_obj_pos.c
+9125:0x000d2351: _lv_layout_list != NULL
+9126:0x000d2369: _lv_obj_style_create_transition
+9128:0x000d2399: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_obj_style.c
+9130:0x000d23e1: lv_obj_del
+9131:0x000d23ec: lv_obj_set_parent
+9132:0x000d23fe: lv_obj_get_disp
+9133:0x000d240e: the active screen was deleted
+9134:0x000d242c: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_obj_tree.c
+9135:0x000d245f: No screen found
+9136:0x000d246f: Can't set the parent of a screen
+9138:0x000d24b6: _lv_disp_refr_timer
+9139:0x000d24ca: lv_refr_area
+9140:0x000d24d7: lv_refr_area_part
+9141:0x000d24e9: draw_buf_rotate
+9142:0x000d24f9: F:\VPN\spark2\src\gui8\lvgl\src\core\lv_refr.c
+9143:0x000d2528: cannot rotate a full refreshed display!
+9144:0x000d2550: Can't draw the background image
+9145:0x000d2570: there is no active screen
+9146:0x000d258a: Can't set draw_buf height using the round function. (Wrong round_cb or to small draw_buf)
+9147:0x000d25ef: lv_draw_img
+9148:0x000d25fb: lv_img_draw_core
+9149:0x000d260c: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_draw_img.c
+9150:0x000d263f: Image draw: src is NULL
+9152:0x000d265f: Image draw error
+9153:0x000d2670: Image draw can't read the line
+9154:0x000d2695: lv_draw_letter
+9155:0x000d26a4: draw_letter_normal
+9158:0x000d27cd: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_draw_label.c
+9159:0x000d2802: lv_draw_letter: font is NULL
+9160:0x000d281f: lv_draw_letter: glyph dsc. not found for U+%X
+9161:0x000d284d: lv_draw_letter: character's bitmap not found
+9162:0x000d287a: Can't draw sub-pixel rendered letter because LV_USE_FONT_SUBPX == 0 in lv_conf.h
+9163:0x000d28cb: lv_draw_letter: invalid bpp
+9164:0x000d2908: lv_draw_mask_add
+9165:0x000d2919: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_draw_mask.c
+9166:0x000d294d: lv_mask_add: no place to add the mask
+9167:0x000d2973: draw_bg_img
+9168:0x000d297f: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_draw_rect.c
+9170:0x000d29d5: _lv_img_cache_open
+9171:0x000d29e8: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_img_cache.c
+9172:0x000d2a1c: Image draw cannot open the image resource
+9173:0x000d2a46: _lv_img_decoder_init
+9174:0x000d2a5b: lv_img_decoder_open
+9175:0x000d2a6f: lv_img_decoder_create
+9176:0x000d2a85: lv_img_decoder_built_in_info
+9177:0x000d2aa2: lv_img_decoder_built_in_open
+9178:0x000d2abf: lv_img_decoder_built_in_read_line
+9179:0x000d2ae1: lv_img_decoder_built_in_line_true_color
+9180:0x000d2b0d: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_img_decoder.c
+9195:0x000d2d03: F:\VPN\spark2\src\gui8\lvgl\src\extra\layouts\flex\lv_flex.c
+9332:0x000d30f7: lv_chart_get_point_pos_by_id
+9337:0x000d3167: F:\VPN\spark2\src\gui8\lvgl\src\extra\widgets\chart\lv_chart.c
+9374:0x000d7a00: lv_disp_drv_register
+9375:0x000d7a15: F:\VPN\spark2\src\gui8\lvgl\src\hal\lv_hal_disp.c
+9378:0x000d7a6d: full_refresh requires at least screen sized draw buffer(s)
+9379:0x000d7aa8: lv_indev_drv_register
+9380:0x000d7abe: _lv_indev_read
+9382:0x000d7aed: F:\VPN\spark2\src\gui8\lvgl\src\hal\lv_hal_indev.c
+9383:0x000d7b20: lv_indev_drv_register: no display registered hence can't attach the indev to a display
+9385:0x000d7b85: lv_anim_start
+9386:0x000d7b93: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_anim.c
+9392:0x000d7c08: lv_palette_main
+9393:0x000d7c18: lv_palette_lighten
+9394:0x000d7c2b: lv_palette_darken
+9402:0x000d7dfa: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_color.c
+9404:0x000d7e3e: lv_fs_open
+9405:0x000d7e49: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_fs.c
+9422:0x000d803e: lv_mem_alloc
+9423:0x000d804b: lv_mem_realloc
+9424:0x000d805a: lv_mem_buf_get
+9425:0x000d8069: lv_mem_buf_release
+9428:0x000d80d4: Out of memory, can't allocate a new buffer (increase your LV_MEM_SIZE/heap size)
+9429:0x000d8125: no more buffers. (increase LV_MEM_BUF_MAX_NUM)
+9430:0x000d8154: No more buffers. Increase LV_MEM_BUF_MAX_NUM.
+9434:0x000d81b9: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_mem.c
+9437:0x000d8207: lv_style_reset
+9438:0x000d8216: lv_style_remove_prop
+9439:0x000d822b: lv_style_set_prop
+9441:0x000d8261: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_style.c
+9444:0x000d82d0: lv_timer_handler
+9445:0x000d82e1: lv_timer_create
+9446:0x000d82f1: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_timer.c
+9448:0x000d8333: It seems lv_tick_inc() is not called.
+9463:0x000d8436: lv_tlsf_add_pool
+9464:0x000d8447: lv_tlsf_create
+9465:0x000d8456: lv_tlsf_free
+9466:0x000d8463: lv_tlsf_realloc
+9482:0x000d8797: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_tlsf.c
+9485:0x000d881e: Asserted at expression: %s
+9487:0x000d886b: lv_tlsf_add_pool: Memory must be aligned by %u bytes.
+9488:0x000d88a2: lv_tlsf_add_pool: Memory size must be between %u and %u bytes.
+9489:0x000d88e2: lv_tlsf_create: Memory must be aligned to %u bytes.
+9496:0x000d8a43: lv_txt_get_size
+9497:0x000d8a53: _lv_txt_set_text_vfmt
+9499:0x000d8a71: F:\VPN\spark2\src\gui8\lvgl\src\misc\lv_txt.c
+9500:0x000d8a9f: lv_txt_get_size: integer overflow while calculating text height
+9501:0x000d8b34: allocate_btn_areas_and_controls
+9502:0x000d8b70: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_btnmatrix.c
+9503:0x000d8ba7: btnm->button_areas != NULL
+9504:0x000d8bc2: btnm->ctrl_bits != NULL
+9505:0x000d8bda: Btn1
+9506:0x000d8bdf: Btn2
+9507:0x000d8be4: Btn3
+9508:0x000d8be9: Btn4
+9509:0x000d8bee: Btn5
+9511:0x000d8c1a: lv_dropdown_set_options
+9512:0x000d8c32: lv_dropdown_set_options_static
+9513:0x000d8c51: lv_dropdown_get_selected_str
+9517:0x000d8cab: lv_dropdown_get_selected_str: the buffer was too small
+9518:0x000d8ce2: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_dropdown.c
+9520:0x000d8d50: draw_img
+9521:0x000d8d59: lv_img_set_src
+9522:0x000d8d84: draw_img: image source type is unknown
+9523:0x000d8dab: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_img.c
+9524:0x000d8ddc: lv_img_set_src: unknown type
+9525:0x000d8df9: lv_img_set_src: unknown image type
+9527:0x000d8e2c: lv_label_is_char_under_pos
+9528:0x000d8e47: lv_label_ins_text
+9529:0x000d8e59: lv_label_set_dot_tmp
+9530:0x000d8e6e: lv_label_set_text
+9531:0x000d8e80: lv_label_set_text_fmt
+9532:0x000d8e96: lv_label_get_letter_pos
+9533:0x000d8eae: lv_label_get_letter_on
+9536:0x000d8ef8: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_label.c
+9540:0x000d8f72: label->text != NULL
+9542:0x000d8fb0: lv_roller_set_options
+9548:0x000d9030: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_roller.c
+9549:0x000d90b8: lv_textarea_add_char
+9550:0x000d90cd: lv_textarea_add_text
+9551:0x000d90e2: lv_textarea_del_char
+9552:0x000d90f7: lv_textarea_set_text
+9554:0x000d913c: F:\VPN\spark2\src\gui8\lvgl\src\widgets\lv_textarea.c
+9556:0x000d9192: lv_imgshow_init
+9557:0x000d91a2: lv_imgshow_deinit
+9558:0x000d91b4: lv_imgshow_msg_analysis
+9567:0x000d92e6: F:\VPN\spark2\src\gui8\lvgl\src\draw\lv_draw_blend.c
+9643:0x000daff3: register_usb_event_cb
+9708:0x000db8a2: -ape compressiontype: %d.
+9737:0x000dbb8b: -sbc encoder open success, min_input is: %d, min_output: %d, rate: %d, ch: %d.
+9744:0x000dbce1: -sbc open input bytes: %d, output bytes %d, ch: %d, bits: %d
+9802:0x000dc56f: Error: input buffer overflow
+10037:0x0010904e: -encrypt key refresh complete status %d
+10064:0x001094fa: -link key request, 
+10065:0x0010950e: -link key found, reply
+10066:0x00109527: -no link key, negative reply
+10070:0x001095d1: -user passkey request, do nothing
+10086:0x00109836: -link key found, reply, 
+10087:0x0010984f: -link key notify event, status ACP_CONNED to ACP_OPEN
+10315:0x0010b75a: -rsp accept, si %x, label %x, req_label %x
+10331:0x0010bae2: -rsp reject, si %x, label %x, req_label %x
+10374:0x0010c2ae: -avctp msg C/R %x, ipid %x, label %x
+10388:0x0010c4cd: -pass through op_id 0x%x, btn state %d, 
+10666:0x0010ebae: -key[%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x] found! 
+10667:0x0010ebff: -No link key
+10668:0x0010ec0e: -link keys are as follows:
+10669:0x0010ec2b: -%02X. type[%02X], cod[%06x], BDADDR[%02X:%02X:%02X:%02X:%02X:%02X], key[%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x], name:%s
+10674:0x0010ed19: -key add update: %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+10675:0x0010ed6d: -key add new: %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+18921:0x001c1f55: KEY(

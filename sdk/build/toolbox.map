@@ -1,0 +1,997 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+                              /tmp/cc9LYA0s.o (__aeabi_dmul)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+                              /tmp/cc9LYA0s.o (__aeabi_dsub)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+                              /tmp/cc9LYA0s.o (__aeabi_ddiv)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_cmpdf2.o)
+                              /tmp/cc9LYA0s.o (__aeabi_dcmpeq)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+                              /tmp/cc9LYA0s.o (__aeabi_ldivmod)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+                              /tmp/cc9LYA0s.o (__aeabi_d2lz)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+                              /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o) (__aeabi_d2ulz)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                              /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                              /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o) (__aeabi_ldiv0)
+/home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_fixunsdfsi.o)
+                              /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o) (__aeabi_d2uiz)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cc9LYA0s.o
+ .data          0x00000000        0x0 /tmp/cc9LYA0s.o
+ .bss           0x00000000        0x0 /tmp/cc9LYA0s.o
+ .comment       0x00000000       0x3a /tmp/cc9LYA0s.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc9LYA0s.o
+ .text          0x00000000        0x0 /tmp/cckQEbEx.o
+ .data          0x00000000        0x0 /tmp/cckQEbEx.o
+ .bss           0x00000000        0x0 /tmp/cckQEbEx.o
+ .comment       0x00000000       0x3a /tmp/cckQEbEx.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cckQEbEx.o
+ .text          0x00000000        0x0 /tmp/cc0GVe5N.o
+ .data          0x00000000        0x0 /tmp/cc0GVe5N.o
+ .bss           0x00000000        0x0 /tmp/cc0GVe5N.o
+ .comment       0x00000000       0x3a /tmp/cc0GVe5N.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc0GVe5N.o
+ .text          0x00000000        0x0 /tmp/cc5TXaoF.o
+ .data          0x00000000        0x0 /tmp/cc5TXaoF.o
+ .bss           0x00000000        0x0 /tmp/cc5TXaoF.o
+ .comment       0x00000000       0x3a /tmp/cc5TXaoF.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc5TXaoF.o
+ .text          0x00000000        0x0 /tmp/ccE7hcs7.o
+ .data          0x00000000        0x0 /tmp/ccE7hcs7.o
+ .bss           0x00000000        0x0 /tmp/ccE7hcs7.o
+ .comment       0x00000000       0x3a /tmp/ccE7hcs7.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccE7hcs7.o
+ .text          0x00000000        0x0 /tmp/cckSIu2o.o
+ .data          0x00000000        0x0 /tmp/cckSIu2o.o
+ .bss           0x00000000        0x0 /tmp/cckSIu2o.o
+ .comment       0x00000000       0x3a /tmp/cckSIu2o.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cckSIu2o.o
+ .text          0x00000000        0x0 /tmp/cckQkNVP.o
+ .data          0x00000000        0x0 /tmp/cckQkNVP.o
+ .bss           0x00000000        0x0 /tmp/cckQkNVP.o
+ .comment       0x00000000       0x3a /tmp/cckQkNVP.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cckQkNVP.o
+ .text          0x00000000        0x0 /tmp/ccKdqZ54.o
+ .data          0x00000000        0x0 /tmp/ccKdqZ54.o
+ .bss           0x00000000        0x0 /tmp/ccKdqZ54.o
+ .comment       0x00000000       0x3a /tmp/ccKdqZ54.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccKdqZ54.o
+ .text          0x00000000        0x0 /tmp/ccT2Rm4v.o
+ .data          0x00000000        0x0 /tmp/ccT2Rm4v.o
+ .bss           0x00000000        0x0 /tmp/ccT2Rm4v.o
+ .comment       0x00000000       0x3a /tmp/ccT2Rm4v.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccT2Rm4v.o
+ .text          0x00000000        0x0 /tmp/ccO8zvdp.o
+ .data          0x00000000        0x0 /tmp/ccO8zvdp.o
+ .bss           0x00000000        0x0 /tmp/ccO8zvdp.o
+ .comment       0x00000000       0x3a /tmp/ccO8zvdp.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccO8zvdp.o
+ .text          0x00000000        0x0 /tmp/ccntBYAv.o
+ .data          0x00000000        0x0 /tmp/ccntBYAv.o
+ .bss           0x00000000        0x0 /tmp/ccntBYAv.o
+ .comment       0x00000000       0x3a /tmp/ccntBYAv.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccntBYAv.o
+ .text          0x00000000        0x0 /tmp/cc7LPbqB.o
+ .data          0x00000000        0x0 /tmp/cc7LPbqB.o
+ .bss           0x00000000        0x0 /tmp/cc7LPbqB.o
+ .comment       0x00000000       0x3a /tmp/cc7LPbqB.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc7LPbqB.o
+ .text          0x00000000        0x0 /tmp/cc1nXo4l.o
+ .data          0x00000000        0x0 /tmp/cc1nXo4l.o
+ .bss           0x00000000        0x0 /tmp/cc1nXo4l.o
+ .comment       0x00000000       0x3a /tmp/cc1nXo4l.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc1nXo4l.o
+ .text          0x00000000        0x0 /tmp/ccralXqX.o
+ .data          0x00000000        0x0 /tmp/ccralXqX.o
+ .bss           0x00000000        0x0 /tmp/ccralXqX.o
+ .comment       0x00000000       0x3a /tmp/ccralXqX.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccralXqX.o
+ .text          0x00000000        0x0 /tmp/ccLxLdt2.o
+ .data          0x00000000        0x0 /tmp/ccLxLdt2.o
+ .bss           0x00000000        0x0 /tmp/ccLxLdt2.o
+ .text.vc_base32_decode
+                0x00000000       0x7c /tmp/ccLxLdt2.o
+ .comment       0x00000000       0x3a /tmp/ccLxLdt2.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccLxLdt2.o
+ .text          0x00000000        0x0 /tmp/cca10NzX.o
+ .data          0x00000000        0x0 /tmp/cca10NzX.o
+ .bss           0x00000000        0x0 /tmp/cca10NzX.o
+ .comment       0x00000000       0x3a /tmp/cca10NzX.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cca10NzX.o
+ .text          0x00000000        0x0 /tmp/cctwii2e.o
+ .data          0x00000000        0x0 /tmp/cctwii2e.o
+ .bss           0x00000000        0x0 /tmp/cctwii2e.o
+ .comment       0x00000000       0x3a /tmp/cctwii2e.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cctwii2e.o
+ .text          0x00000000        0x0 /tmp/ccry1H2I.o
+ .data          0x00000000        0x0 /tmp/ccry1H2I.o
+ .bss           0x00000000        0x0 /tmp/ccry1H2I.o
+ .text.yp3_home_toggle
+                0x00000000        0x2 /tmp/ccry1H2I.o
+ .text.yp3_home_reply
+                0x00000000       0x2e /tmp/ccry1H2I.o
+ .comment       0x00000000       0x3a /tmp/ccry1H2I.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccry1H2I.o
+ .text          0x00000000        0x0 /tmp/cc3g78sz.o
+ .data          0x00000000        0x0 /tmp/cc3g78sz.o
+ .bss           0x00000000        0x0 /tmp/cc3g78sz.o
+ .text.yp3_home_reply_entry
+                0x00000000        0x8 /tmp/cc3g78sz.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/cc3g78sz.o
+ .text          0x00000000        0x0 /tmp/ccguIibE.o
+ .data          0x00000000        0x0 /tmp/ccguIibE.o
+ .bss           0x00000000        0x0 /tmp/ccguIibE.o
+ .comment       0x00000000       0x3a /tmp/ccguIibE.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccguIibE.o
+ .text          0x00000000        0x0 /tmp/ccJXNz3V.o
+ .data          0x00000000        0x0 /tmp/ccJXNz3V.o
+ .bss           0x00000000        0x0 /tmp/ccJXNz3V.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/ccJXNz3V.o
+ .text          0x00000000      0x254 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_cmpdf2.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_cmpdf2.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .text          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+ .comment       0x00000000       0x3a /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+ .ARM.attributes
+                0x00000000       0x34 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+ .text          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+ .comment       0x00000000       0x3a /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+ .ARM.attributes
+                0x00000000       0x34 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+ .text          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.extab.text.__udivmoddi4
+                0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.exidx.text.__udivmoddi4
+                0x00000000        0x8 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .comment       0x00000000       0x3a /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000000       0x34 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_fixunsdfsi.o)
+ .bss           0x00000000        0x0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_fixunsdfsi.o)
+ .ARM.attributes
+                0x00000000       0x22 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_fixunsdfsi.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+APPFLASH         0x00c19000         0x001e3000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00c19000                        APP_FLASH_BASE = 0xc19000
+LOAD /tmp/cc9LYA0s.o
+LOAD /tmp/cckQEbEx.o
+LOAD /tmp/cc0GVe5N.o
+LOAD /tmp/cc5TXaoF.o
+LOAD /tmp/ccE7hcs7.o
+LOAD /tmp/cckSIu2o.o
+LOAD /tmp/cckQkNVP.o
+LOAD /tmp/ccKdqZ54.o
+LOAD /tmp/ccT2Rm4v.o
+LOAD /tmp/ccO8zvdp.o
+LOAD /tmp/ccntBYAv.o
+LOAD /tmp/cc7LPbqB.o
+LOAD /tmp/cc1nXo4l.o
+LOAD /tmp/ccralXqX.o
+LOAD /tmp/ccLxLdt2.o
+LOAD /tmp/cca10NzX.o
+LOAD /tmp/cctwii2e.o
+LOAD /tmp/ccry1H2I.o
+LOAD /tmp/cc3g78sz.o
+LOAD /tmp/ccguIibE.o
+LOAD /tmp/ccJXNz3V.o
+LOAD /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+                0x00c19000                        APP_FLASH_BASE = DEFINED (APP_FLASH_BASE)?APP_FLASH_BASE:0xdc4000
+
+.text           0x00c19000     0x85ec
+ *(.yp3_header)
+ .yp3_header    0x00c19000       0x14 /tmp/cckQkNVP.o
+                0x00c19000                yp3_app_header
+ *(.text .text.*)
+ .text.parse_num
+                0x00c19014       0xa4 /tmp/cc9LYA0s.o
+ .text.refresh  0x00c190b8      0x1b8 /tmp/cc9LYA0s.o
+ .text.build    0x00c19270       0x94 /tmp/cc9LYA0s.o
+ .text.key_cb   0x00c19304      0x208 /tmp/cc9LYA0s.o
+ .text.put_digits
+                0x00c1950c       0x44 /tmp/cckQEbEx.o
+ .text.put_fixed
+                0x00c19550       0xb8 /tmp/cckQEbEx.o
+ .text.back_cb  0x00c19608        0x4 /tmp/cckQEbEx.o
+ *fill*         0x00c1960c        0x4 
+ .text.refresh  0x00c19610      0x3b4 /tmp/cckQEbEx.o
+ .text.key_cb   0x00c199c4      0x118 /tmp/cckQEbEx.o
+ .text.cat_cb   0x00c19adc       0x40 /tmp/cckQEbEx.o
+ .text.unit_cb  0x00c19b1c       0x58 /tmp/cckQEbEx.o
+ .text.value_row.isra.0
+                0x00c19b74       0xb0 /tmp/cckQEbEx.o
+ .text.build    0x00c19c24       0xd8 /tmp/cckQEbEx.o
+ .text.lv_color_hex
+                0x00c19cfc       0x1e /tmp/cc0GVe5N.o
+ .text.back_cb  0x00c19d1a        0x4 /tmp/cc0GVe5N.o
+ *fill*         0x00c19d1e        0x2 
+ .text.refresh  0x00c19d20       0xac /tmp/cc0GVe5N.o
+ .text.build    0x00c19dcc      0x17c /tmp/cc0GVe5N.o
+ .text.reset_cb
+                0x00c19f48       0x2c /tmp/cc0GVe5N.o
+ .text.step_cb  0x00c19f74       0x58 /tmp/cc0GVe5N.o
+ .text.tab_cb   0x00c19fcc       0x28 /tmp/cc0GVe5N.o
+ .text.close_app
+                0x00c19ff4       0x12 /tmp/cc5TXaoF.o
+ *fill*         0x00c1a006        0x2 
+ .text.show_faces
+                0x00c1a008       0xb0 /tmp/cc5TXaoF.o
+ .text.roll_cb  0x00c1a0b8       0x30 /tmp/cc5TXaoF.o
+ .text.back_cb  0x00c1a0e8        0x4 /tmp/cc5TXaoF.o
+ .text.apply_mode
+                0x00c1a0ec      0x14c /tmp/cc5TXaoF.o
+ .text.mode_cb  0x00c1a238       0x38 /tmp/cc5TXaoF.o
+ .text.anim_cb  0x00c1a270       0x36 /tmp/cc5TXaoF.o
+ *fill*         0x00c1a2a6        0x2 
+ .text.build    0x00c1a2a8      0x100 /tmp/cc5TXaoF.o
+ .text.lv_color_hex
+                0x00c1a3a8       0x1e /tmp/ccE7hcs7.o
+ .text.cat      0x00c1a3c6       0x22 /tmp/ccE7hcs7.o
+ .text.layout   0x00c1a3e8      0x118 /tmp/ccE7hcs7.o
+ .text.show_error
+                0x00c1a500       0x2c /tmp/ccE7hcs7.o
+ .text.visible  0x00c1a52c       0x28 /tmp/ccE7hcs7.o
+ .text.fb_close
+                0x00c1a554       0x24 /tmp/ccE7hcs7.o
+ .text.label.constprop.0
+                0x00c1a578       0x30 /tmp/ccE7hcs7.o
+ .text.panel.constprop.0
+                0x00c1a5a8       0x30 /tmp/ccE7hcs7.o
+ .text.render_page
+                0x00c1a5d8       0xc8 /tmp/ccE7hcs7.o
+ .text.sanitize.isra.0
+                0x00c1a6a0       0x44 /tmp/ccE7hcs7.o
+ .text.list_refresh
+                0x00c1a6e4      0x308 /tmp/ccE7hcs7.o
+ .text.page_down_cb
+                0x00c1a9ec       0x40 /tmp/ccE7hcs7.o
+ .text.page_up_cb
+                0x00c1aa2c       0x32 /tmp/ccE7hcs7.o
+ .text.files_back_cb
+                0x00c1aa5e       0x4e /tmp/ccE7hcs7.o
+ .text.list_cb  0x00c1aaac      0x254 /tmp/ccE7hcs7.o
+ .text.build    0x00c1ad00      0x27c /tmp/ccE7hcs7.o
+ .text.reader_back_cb
+                0x00c1af7c       0x3a /tmp/ccE7hcs7.o
+ .text.text_cb  0x00c1afb6      0x1c4 /tmp/ccE7hcs7.o
+ .text.spawn    0x00c1b17a       0x60 /tmp/cckSIu2o.o
+ .text.back_cb  0x00c1b1da        0x4 /tmp/cckSIu2o.o
+ *fill*         0x00c1b1de        0x2 
+ .text.refresh  0x00c1b1e0      0x180 /tmp/cckSIu2o.o
+ .text.new_game
+                0x00c1b360       0x30 /tmp/cckSIu2o.o
+ .text.new_game_cb
+                0x00c1b390       0x12 /tmp/cckSIu2o.o
+ *fill*         0x00c1b3a2        0x2 
+ .text.build    0x00c1b3a4      0x164 /tmp/cckSIu2o.o
+ .text.move.constprop.0
+                0x00c1b508      0x10e /tmp/cckSIu2o.o
+ .text.board_cb
+                0x00c1b616       0xb2 /tmp/cckSIu2o.o
+ .text.lv_color_hex
+                0x00c1b6c8       0x1e /tmp/cckQkNVP.o
+ *fill*         0x00c1b6e6        0x2 
+ .text.ctx_get  0x00c1b6e8       0x14 /tmp/cckQkNVP.o
+ .text.stop_app
+                0x00c1b6fc       0x10 /tmp/cckQkNVP.o
+ .text.yp3_style_color
+                0x00c1b70c        0x6 /tmp/cckQkNVP.o
+ .text.yp3_style_num
+                0x00c1b712        0x4 /tmp/cckQkNVP.o
+ *fill*         0x00c1b716        0x2 
+ .text.go       0x00c1b718       0x20 /tmp/cckQkNVP.o
+ .text.launch_cb
+                0x00c1b738       0x10 /tmp/cckQkNVP.o
+ .text.page_cb  0x00c1b748       0x50 /tmp/cckQkNVP.o
+ .text.exit_cb  0x00c1b798        0xc /tmp/cckQkNVP.o
+ .text.root_deleted_cb
+                0x00c1b7a4       0x2a /tmp/cckQkNVP.o
+ .text.tb_state
+                0x00c1b7ce        0xc /tmp/cckQkNVP.o
+                0x00c1b7ce                tb_state
+ *fill*         0x00c1b7da        0x2 
+ .text.tb_random
+                0x00c1b7dc       0x2c /tmp/cckQkNVP.o
+                0x00c1b7dc                tb_random
+ .text.tb_strlen
+                0x00c1b808        0xe /tmp/cckQkNVP.o
+                0x00c1b808                tb_strlen
+ .text.tb_style_box
+                0x00c1b816       0x82 /tmp/cckQkNVP.o
+                0x00c1b816                tb_style_box
+ .text.tile     0x00c1b898       0x7c /tmp/cckQkNVP.o
+ .text.tb_button
+                0x00c1b914       0x54 /tmp/cckQkNVP.o
+                0x00c1b914                tb_button
+ .text.build_launcher
+                0x00c1b968      0x120 /tmp/cckQkNVP.o
+ .text.switch_timer_cb
+                0x00c1ba88       0x90 /tmp/cckQkNVP.o
+ .text.app_main
+                0x00c1bb18       0xb8 /tmp/cckQkNVP.o
+ .text.tb_style_keypad
+                0x00c1bbd0       0x90 /tmp/cckQkNVP.o
+                0x00c1bbd0                tb_style_keypad
+ .text.tb_header
+                0x00c1bc60       0x4c /tmp/cckQkNVP.o
+                0x00c1bc60                tb_header
+ .text.tb_back_to_launcher
+                0x00c1bcac        0x6 /tmp/cckQkNVP.o
+                0x00c1bcac                tb_back_to_launcher
+ .text.back_cb  0x00c1bcb2        0x4 /tmp/cckQkNVP.o
+ .text.lv_color_hex
+                0x00c1bcb6       0x1e /tmp/ccKdqZ54.o
+ .text.neighbours
+                0x00c1bcd4       0x52 /tmp/ccKdqZ54.o
+ .text.count_around
+                0x00c1bd26       0x30 /tmp/ccKdqZ54.o
+ .text.show     0x00c1bd56       0x2e /tmp/ccKdqZ54.o
+ .text.back_cb  0x00c1bd84        0x4 /tmp/ccKdqZ54.o
+ .text.yp3_style_color
+                0x00c1bd88        0x6 /tmp/ccKdqZ54.o
+ *fill*         0x00c1bd8e        0x2 
+ .text.update_info
+                0x00c1bd90       0x38 /tmp/ccKdqZ54.o
+ .text.reveal   0x00c1bdc8      0x1ac /tmp/ccKdqZ54.o
+ .text.new_game
+                0x00c1bf74       0x50 /tmp/ccKdqZ54.o
+ .text.new_game_cb
+                0x00c1bfc4       0x12 /tmp/ccKdqZ54.o
+ *fill*         0x00c1bfd6        0x2 
+ .text.board_cb
+                0x00c1bfd8      0x12c /tmp/ccKdqZ54.o
+ .text.build    0x00c1c104      0x1d8 /tmp/ccKdqZ54.o
+ .text.close_app
+                0x00c1c2dc       0x12 /tmp/ccT2Rm4v.o
+ .text.back_cb  0x00c1c2ee        0x4 /tmp/ccT2Rm4v.o
+ *fill*         0x00c1c2f2        0x2 
+ .text.light    0x00c1c2f4       0x40 /tmp/ccT2Rm4v.o
+ .text.start_cb
+                0x00c1c334       0x4c /tmp/ccT2Rm4v.o
+ .text.pad_cb   0x00c1c380       0xc0 /tmp/ccT2Rm4v.o
+ .text.build    0x00c1c440      0x138 /tmp/ccT2Rm4v.o
+ .text.tick_cb  0x00c1c578      0x110 /tmp/ccT2Rm4v.o
+ .text.lv_color_hex
+                0x00c1c688       0x1e /tmp/ccO8zvdp.o
+ .text.close_app
+                0x00c1c6a6       0x12 /tmp/ccO8zvdp.o
+ .text.set_cell
+                0x00c1c6b8       0x34 /tmp/ccO8zvdp.o
+ .text.spawn_food
+                0x00c1c6ec       0x40 /tmp/ccO8zvdp.o
+ .text.back_cb  0x00c1c72c        0x4 /tmp/ccO8zvdp.o
+ .text.yp3_style_color.constprop.0
+                0x00c1c730        0xa /tmp/ccO8zvdp.o
+ .text.push_dir
+                0x00c1c73a       0x5a /tmp/ccO8zvdp.o
+ .text.show_msg
+                0x00c1c794       0x22 /tmp/ccO8zvdp.o
+ *fill*         0x00c1c7b6        0x2 
+ .text.new_game
+                0x00c1c7b8       0x80 /tmp/ccO8zvdp.o
+ .text.board_cb
+                0x00c1c838       0xd0 /tmp/ccO8zvdp.o
+ .text.new_game_cb
+                0x00c1c908       0x12 /tmp/ccO8zvdp.o
+ *fill*         0x00c1c91a        0x2 
+ .text.tick_cb  0x00c1c91c      0x14c /tmp/ccO8zvdp.o
+ .text.build    0x00c1ca68      0x214 /tmp/ccO8zvdp.o
+ .text.put_time
+                0x00c1cc7c       0x9a /tmp/ccntBYAv.o
+ .text.close_app
+                0x00c1cd16       0x12 /tmp/ccntBYAv.o
+ .text.elapsed  0x00c1cd28       0x18 /tmp/ccntBYAv.o
+ .text.show_time
+                0x00c1cd40       0x1c /tmp/ccntBYAv.o
+ .text.tick_cb  0x00c1cd5c       0x18 /tmp/ccntBYAv.o
+ .text.show_laps
+                0x00c1cd74       0x90 /tmp/ccntBYAv.o
+ .text.lap_cb   0x00c1ce04       0x42 /tmp/ccntBYAv.o
+ *fill*         0x00c1ce46        0x2 
+ .text.show_buttons
+                0x00c1ce48       0x84 /tmp/ccntBYAv.o
+ .text.start_cb
+                0x00c1cecc       0x38 /tmp/ccntBYAv.o
+ .text.build    0x00c1cf04      0x108 /tmp/ccntBYAv.o
+ .text.lv_color_hex
+                0x00c1d00c       0x1e /tmp/cc7LPbqB.o
+ .text.back_cb  0x00c1d02a        0x4 /tmp/cc7LPbqB.o
+ .text.yp3_style_color
+                0x00c1d02e        0x6 /tmp/cc7LPbqB.o
+ .text.winner   0x00c1d034       0x40 /tmp/cc7LPbqB.o
+ .text.minimax  0x00c1d074       0x76 /tmp/cc7LPbqB.o
+ *fill*         0x00c1d0ea        0x2 
+ .text.cpu_pick
+                0x00c1d0ec       0x9c /tmp/cc7LPbqB.o
+ .text.check_end
+                0x00c1d188       0x4c /tmp/cc7LPbqB.o
+ .text.new_game
+                0x00c1d1d4       0x7c /tmp/cc7LPbqB.o
+ .text.new_game_cb
+                0x00c1d250       0x12 /tmp/cc7LPbqB.o
+ *fill*         0x00c1d262        0x2 
+ .text.cell_cb  0x00c1d264       0x90 /tmp/cc7LPbqB.o
+ .text.build    0x00c1d2f4      0x190 /tmp/cc7LPbqB.o
+ .text.lv_color_hex
+                0x00c1d484       0x1e /tmp/cc1nXo4l.o
+ .text.close_app
+                0x00c1d4a2       0x12 /tmp/cc1nXo4l.o
+ .text.back_cb  0x00c1d4b4        0x4 /tmp/cc1nXo4l.o
+ .text.remaining_ms
+                0x00c1d4b8       0x24 /tmp/cc1nXo4l.o
+ .text.refresh_time
+                0x00c1d4dc       0x30 /tmp/cc1nXo4l.o
+ .text.yp3_style_color.constprop.0
+                0x00c1d50c        0x8 /tmp/cc1nXo4l.o
+ .text.refresh  0x00c1d514       0x54 /tmp/cc1nXo4l.o
+ .text.refresh_mode
+                0x00c1d568       0x94 /tmp/cc1nXo4l.o
+ .text.tick_cb  0x00c1d5fc       0xd8 /tmp/cc1nXo4l.o
+ .text.phase_len
+                0x00c1d6d4       0x34 /tmp/cc1nXo4l.o
+ .text.overlay_cb
+                0x00c1d708       0x5a /tmp/cc1nXo4l.o
+ .text.reset_cb
+                0x00c1d762       0x46 /tmp/cc1nXo4l.o
+ .text.mode_cb  0x00c1d7a8       0x36 /tmp/cc1nXo4l.o
+ .text.adjust_cb
+                0x00c1d7de       0x80 /tmp/cc1nXo4l.o
+ *fill*         0x00c1d85e        0x2 
+ .text.small_button.isra.0
+                0x00c1d860       0x48 /tmp/cc1nXo4l.o
+ .text.build    0x00c1d8a8      0x22c /tmp/cc1nXo4l.o
+ .text.start_cb
+                0x00c1dad4       0x40 /tmp/cc1nXo4l.o
+ .text.lv_color_hex
+                0x00c1db14       0x1e /tmp/ccralXqX.o
+ .text.cat      0x00c1db32       0x22 /tmp/ccralXqX.o
+ .text.set_secret
+                0x00c1db54       0x26 /tmp/ccralXqX.o
+ *fill*         0x00c1db7a        0x2 
+ .text.wipe_all
+                0x00c1db7c       0xb8 /tmp/ccralXqX.o
+ .text.vault_close
+                0x00c1dc34       0x26 /tmp/ccralXqX.o
+ *fill*         0x00c1dc5a        0x2 
+ .text.map_switch_cb
+                0x00c1dc5c       0x44 /tmp/ccralXqX.o
+ .text.touch    0x00c1dca0        0xe /tmp/ccralXqX.o
+ .text.activity_cb
+                0x00c1dcae       0x12 /tmp/ccralXqX.o
+ .text.entry_at
+                0x00c1dcc0       0x2c /tmp/ccralXqX.o
+ .text.panel    0x00c1dcec       0x30 /tmp/ccralXqX.o
+ .text.show     0x00c1dd1c        0xe /tmp/ccralXqX.o
+ .text.show_view
+                0x00c1dd2a       0x36 /tmp/ccralXqX.o
+ .text.detail_back_cb
+                0x00c1dd60       0x44 /tmp/ccralXqX.o
+ .text.label.constprop.0
+                0x00c1dda4       0x30 /tmp/ccralXqX.o
+ .text.yp3_style_color.constprop.0
+                0x00c1ddd4        0x8 /tmp/ccralXqX.o
+ .text.show_stars
+                0x00c1dddc       0x64 /tmp/ccralXqX.o
+ .text.lock     0x00c1de40       0x44 /tmp/ccralXqX.o
+ .text.lock_cb  0x00c1de84       0x14 /tmp/ccralXqX.o
+ .text.yp3_style_num.constprop.0
+                0x00c1de98        0x6 /tmp/ccralXqX.o
+ *fill*         0x00c1de9e        0x2 
+ .text.build    0x00c1dea0      0x3e0 /tmp/ccralXqX.o
+ .text.draw_totp
+                0x00c1e280      0x1a0 /tmp/ccralXqX.o
+ .text.key_cb   0x00c1e420      0x254 /tmp/ccralXqX.o
+ .text.cat_str.isra.0
+                0x00c1e674      0x100 /tmp/ccralXqX.o
+ .text.draw_password
+                0x00c1e774       0xd0 /tmp/ccralXqX.o
+ .text.detail_tap_cb
+                0x00c1e844       0x50 /tmp/ccralXqX.o
+ .text.list_cb  0x00c1e894      0x10c /tmp/ccralXqX.o
+ .text.list_refresh
+                0x00c1e9a0       0xe4 /tmp/ccralXqX.o
+ .text.page_cb  0x00c1ea84       0x48 /tmp/ccralXqX.o
+ .text.tick_cb  0x00c1eacc      0x1fc /tmp/ccralXqX.o
+ .text.st32be   0x00c1ecc8       0x10 /tmp/ccLxLdt2.o
+ .text.sha256_compress
+                0x00c1ecd8      0x120 /tmp/ccLxLdt2.o
+ .text.sha1_compress
+                0x00c1edf8      0x104 /tmp/ccLxLdt2.o
+ .text.vc_wipe  0x00c1eefc       0x10 /tmp/ccLxLdt2.o
+                0x00c1eefc                vc_wipe
+ .text.vc_copy  0x00c1ef0c       0x14 /tmp/ccLxLdt2.o
+                0x00c1ef0c                vc_copy
+ .text.vc_equal_ct
+                0x00c1ef20       0x20 /tmp/ccLxLdt2.o
+                0x00c1ef20                vc_equal_ct
+ .text.vc_sha256_init
+                0x00c1ef40       0x20 /tmp/ccLxLdt2.o
+                0x00c1ef40                vc_sha256_init
+ .text.vc_sha256_update
+                0x00c1ef60       0x4e /tmp/ccLxLdt2.o
+                0x00c1ef60                vc_sha256_update
+ .text.vc_sha256_final
+                0x00c1efae       0xa4 /tmp/ccLxLdt2.o
+                0x00c1efae                vc_sha256_final
+ .text.vc_hmac_sha256
+                0x00c1f052       0xb8 /tmp/ccLxLdt2.o
+                0x00c1f052                vc_hmac_sha256
+ *fill*         0x00c1f10a        0x2 
+ .text.vc_sha1_init
+                0x00c1f10c       0x3c /tmp/ccLxLdt2.o
+                0x00c1f10c                vc_sha1_init
+ .text.vc_sha1_update
+                0x00c1f148       0x4e /tmp/ccLxLdt2.o
+                0x00c1f148                vc_sha1_update
+ .text.vc_sha1_final
+                0x00c1f196       0xa4 /tmp/ccLxLdt2.o
+                0x00c1f196                vc_sha1_final
+ .text.vc_hmac_sha1
+                0x00c1f23a       0xb2 /tmp/ccLxLdt2.o
+                0x00c1f23a                vc_hmac_sha1
+ .text.vc_pbkdf2_start
+                0x00c1f2ec      0x164 /tmp/ccLxLdt2.o
+                0x00c1f2ec                vc_pbkdf2_start
+ .text.vc_pbkdf2_step
+                0x00c1f450       0xc0 /tmp/ccLxLdt2.o
+                0x00c1f450                vc_pbkdf2_step
+ .text.vc_pbkdf2_finish
+                0x00c1f510       0x1e /tmp/ccLxLdt2.o
+                0x00c1f510                vc_pbkdf2_finish
+ *fill*         0x00c1f52e        0x2 
+ .text.vc_chacha20_block
+                0x00c1f530      0x24c /tmp/ccLxLdt2.o
+                0x00c1f530                vc_chacha20_block
+ .text.vc_chacha20_xor
+                0x00c1f77c       0x5c /tmp/ccLxLdt2.o
+                0x00c1f77c                vc_chacha20_xor
+ .text.vc_totp  0x00c1f7d8       0x7a /tmp/ccLxLdt2.o
+                0x00c1f7d8                vc_totp
+ .text.take_str
+                0x00c1f852       0x26 /tmp/cca10NzX.o
+ .text.vf_check_header
+                0x00c1f878       0x5c /tmp/cca10NzX.o
+                0x00c1f878                vf_check_header
+ .text.vf_split_keys
+                0x00c1f8d4       0x34 /tmp/cca10NzX.o
+                0x00c1f8d4                vf_split_keys
+ .text.vf_open  0x00c1f908       0x5a /tmp/cca10NzX.o
+                0x00c1f908                vf_open
+ .text.vf_next  0x00c1f962      0x112 /tmp/cca10NzX.o
+                0x00c1f962                vf_next
+ .text.read_clock
+                0x00c1fa74       0x42 /tmp/cctwii2e.o
+ *fill*         0x00c1fab6        0x2 
+ .text.vault_civil_to_unix
+                0x00c1fab8       0x80 /tmp/cctwii2e.o
+                0x00c1fab8                vault_civil_to_unix
+ .text.vault_local_clock
+                0x00c1fb38       0x38 /tmp/cctwii2e.o
+                0x00c1fb38                vault_local_clock
+ .text.vault_unix_time
+                0x00c1fb70       0x68 /tmp/cctwii2e.o
+                0x00c1fb70                vault_unix_time
+ .text.yp3_reply_entry
+                0x00c1fbd8        0x8 /tmp/cc3g78sz.o
+                0x00c1fbd8                yp3_reply_entry
+ .text.yp3_reply
+                0x00c1fbe0       0x1a /tmp/ccguIibE.o
+                0x00c1fbe0                yp3_reply
+ *fill*         0x00c1fbfa        0x2 
+ .text          0x00c1fbfc      0x378 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_addsubdf3.o)
+                0x00c1fbfc                __aeabi_drsub
+                0x00c1fc04                __aeabi_dsub
+                0x00c1fc04                __subdf3
+                0x00c1fc08                __adddf3
+                0x00c1fc08                __aeabi_dadd
+                0x00c1fe80                __aeabi_ui2d
+                0x00c1fe80                __floatunsidf
+                0x00c1fea0                __floatsidf
+                0x00c1fea0                __aeabi_i2d
+                0x00c1fec4                __extendsfdf2
+                0x00c1fec4                __aeabi_f2d
+                0x00c1ff08                __aeabi_ul2d
+                0x00c1ff08                __floatundidf
+                0x00c1ff18                __floatdidf
+                0x00c1ff18                __aeabi_l2d
+ .text          0x00c1ff74      0x424 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_muldivdf3.o)
+                0x00c1ff74                __aeabi_dmul
+                0x00c1ff74                __muldf3
+                0x00c201c8                __aeabi_ddiv
+                0x00c201c8                __divdf3
+ .text          0x00c20398      0x110 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_cmpdf2.o)
+                0x00c20398                __gtdf2
+                0x00c20398                __gedf2
+                0x00c203a0                __ltdf2
+                0x00c203a0                __ledf2
+                0x00c203a8                __cmpdf2
+                0x00c203a8                __eqdf2
+                0x00c203a8                __nedf2
+                0x00c20424                __aeabi_cdrcmple
+                0x00c20434                __aeabi_cdcmple
+                0x00c20434                __aeabi_cdcmpeq
+                0x00c20444                __aeabi_dcmpeq
+                0x00c20458                __aeabi_dcmplt
+                0x00c2046c                __aeabi_dcmple
+                0x00c20480                __aeabi_dcmpge
+                0x00c20494                __aeabi_dcmpgt
+ .text          0x00c204a8       0xa0 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+                0x00c204a8                __aeabi_ldivmod
+ .text.__fixdfdi
+                0x00c20548       0x30 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixdfdi.o)
+                0x00c20548                __aeabi_d2lz
+                0x00c20548                __fixdfdi
+ .text.__fixunsdfdi
+                0x00c20578       0x3c /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_fixunsdfdi.o)
+                0x00c20578                __aeabi_d2ulz
+                0x00c20578                __fixunsdfdi
+ .text.__udivmoddi4
+                0x00c205b4      0x320 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x00c205b4                __udivmoddi4
+ .text          0x00c208d4        0x4 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x00c208d4                __aeabi_ldiv0
+                0x00c208d4                __aeabi_idiv0
+ .text          0x00c208d8       0x40 /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a(_arm_fixunsdfsi.o)
+                0x00c208d8                __fixunsdfsi
+                0x00c208d8                __aeabi_d2uiz
+ *(.rodata .rodata.*)
+ .rodata.refresh.str1.1
+                0x00c20918      0x4e4 /tmp/cc9LYA0s.o
+                                  0xf (size before relaxing)
+ .rodata.build.str1.1
+                0x00c20dfc        0x0 /tmp/cc9LYA0s.o
+                                  0x5 (size before relaxing)
+ .rodata.str1.1
+                0x00c20dfc        0x0 /tmp/cc9LYA0s.o
+                                 0x27 (size before relaxing)
+ .rodata.keys_map
+                0x00c20dfc       0x5c /tmp/cc9LYA0s.o
+ .rodata.refresh.str1.1
+                0x00c20e58        0x0 /tmp/cckQEbEx.o
+                                  0xb (size before relaxing)
+ .rodata.value_row.isra.0.str1.1
+                0x00c20e58        0x0 /tmp/cckQEbEx.o
+                                  0x1 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c20e58        0x0 /tmp/cckQEbEx.o
+                                  0x2 (size before relaxing)
+ .rodata.str1.1
+                0x00c20e58        0x0 /tmp/cckQEbEx.o
+                                 0xb0 (size before relaxing)
+ .rodata.keys_map
+                0x00c20e58       0x4c /tmp/cckQEbEx.o
+ .rodata.cats   0x00c20ea4       0x3c /tmp/cckQEbEx.o
+ .rodata.speed_u
+                0x00c20ee0       0x50 /tmp/cckQEbEx.o
+ .rodata.volume_u
+                0x00c20f30       0xa0 /tmp/cckQEbEx.o
+ .rodata.temp_u
+                0x00c20fd0       0x30 /tmp/cckQEbEx.o
+ .rodata.weight_u
+                0x00c21000       0x70 /tmp/cckQEbEx.o
+ .rodata.length_u
+                0x00c21070       0x80 /tmp/cckQEbEx.o
+ .rodata.refresh.str1.1
+                0x00c210f0        0x0 /tmp/cc0GVe5N.o
+                                  0xf (size before relaxing)
+ .rodata.build.str1.1
+                0x00c210f0        0x0 /tmp/cc0GVe5N.o
+                                  0x8 (size before relaxing)
+ .rodata.str1.1
+                0x00c210f0        0x0 /tmp/cc0GVe5N.o
+                                  0xe (size before relaxing)
+ .rodata.names.0
+                0x00c210f0        0xc /tmp/cc0GVe5N.o
+ .rodata.tab_colors
+                0x00c210fc        0xc /tmp/cc0GVe5N.o
+ .rodata.show_faces.str1.1
+                0x00c21108        0x0 /tmp/cc5TXaoF.o
+                                 0x39 (size before relaxing)
+ .rodata.apply_mode.str1.1
+                0x00c21108        0x0 /tmp/cc5TXaoF.o
+                                  0x4 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21108        0x0 /tmp/cc5TXaoF.o
+                                  0x3 (size before relaxing)
+ .rodata.str1.1
+                0x00c21108        0x0 /tmp/cc5TXaoF.o
+                                 0x31 (size before relaxing)
+ .rodata.modes  0x00c21108       0x48 /tmp/cc5TXaoF.o
+ .rodata.show_error.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x16 (size before relaxing)
+ .rodata.label.constprop.0.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                  0x1 (size before relaxing)
+ .rodata.render_page.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x1e (size before relaxing)
+ .rodata.list_refresh.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x3b (size before relaxing)
+ .rodata.list_cb.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x2d (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x18 (size before relaxing)
+ .rodata.str1.1
+                0x00c21150        0x0 /tmp/ccE7hcs7.o
+                                 0x5c (size before relaxing)
+ .rodata.CSWTCH.58
+                0x00c21150       0x48 /tmp/ccE7hcs7.o
+ .rodata        0x00c21198       0x18 /tmp/ccE7hcs7.o
+ .rodata.refresh.str1.1
+                0x00c211b0        0x0 /tmp/cckSIu2o.o
+                                  0x8 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c211b0        0x0 /tmp/cckSIu2o.o
+                                  0x6 (size before relaxing)
+ .rodata.str1.1
+                0x00c211b0        0x0 /tmp/cckSIu2o.o
+                                  0x5 (size before relaxing)
+ .rodata.build_launcher.str1.1
+                0x00c211b0        0x0 /tmp/cckQkNVP.o
+                                 0x14 (size before relaxing)
+ .rodata.str1.1
+                0x00c211b0        0x0 /tmp/cckQkNVP.o
+                                  0x5 (size before relaxing)
+ .rodata.update_info.str1.1
+                0x00c211b0        0x0 /tmp/ccKdqZ54.o
+                                  0xc (size before relaxing)
+ .rodata.reveal.str1.1
+                0x00c211b0        0x0 /tmp/ccKdqZ54.o
+                                  0x6 (size before relaxing)
+ .rodata.new_game.str1.1
+                0x00c211b0        0x0 /tmp/ccKdqZ54.o
+                                  0x2 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c211b0        0x0 /tmp/ccKdqZ54.o
+                                  0x9 (size before relaxing)
+ .rodata.str1.1
+                0x00c211b0        0x0 /tmp/ccKdqZ54.o
+                                 0x16 (size before relaxing)
+ .rodata.NUM_TXT
+                0x00c211b0       0x24 /tmp/ccKdqZ54.o
+ .rodata.start_cb.str1.1
+                0x00c211d4        0x0 /tmp/ccT2Rm4v.o
+                                  0xc (size before relaxing)
+ .rodata.pad_cb.str1.1
+                0x00c211d4        0x0 /tmp/ccT2Rm4v.o
+                                 0x1f (size before relaxing)
+ .rodata.build.str1.1
+                0x00c211d4        0x0 /tmp/ccT2Rm4v.o
+                                  0xf (size before relaxing)
+ .rodata.tick_cb.str1.1
+                0x00c211d4        0x0 /tmp/ccT2Rm4v.o
+                                 0x13 (size before relaxing)
+ .rodata.str1.1
+                0x00c211d4        0x0 /tmp/ccT2Rm4v.o
+                                  0x6 (size before relaxing)
+ .rodata.LIT    0x00c211d4       0x10 /tmp/ccT2Rm4v.o
+ .rodata.DIM    0x00c211e4       0x10 /tmp/ccT2Rm4v.o
+ .rodata.new_game.str1.1
+                0x00c211f4        0x0 /tmp/ccO8zvdp.o
+                                  0xf (size before relaxing)
+ .rodata.tick_cb.str1.1
+                0x00c211f4        0x0 /tmp/ccO8zvdp.o
+                                 0x13 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c211f4        0x0 /tmp/ccO8zvdp.o
+                                  0xb (size before relaxing)
+ .rodata.ctrl.0
+                0x00c211f4        0x8 /tmp/ccO8zvdp.o
+ .rodata.str1.1
+                0x00c211fc        0x0 /tmp/ccO8zvdp.o
+                                  0x6 (size before relaxing)
+ .rodata.DY     0x00c211fc        0x4 /tmp/ccO8zvdp.o
+ .rodata.DX     0x00c21200        0x4 /tmp/ccO8zvdp.o
+ .rodata.show_buttons.str1.1
+                0x00c21204        0x0 /tmp/ccntBYAv.o
+                                 0x15 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21204        0x0 /tmp/ccntBYAv.o
+                                  0x7 (size before relaxing)
+ .rodata.check_end.str1.1
+                0x00c21204        0x0 /tmp/cc7LPbqB.o
+                                 0x25 (size before relaxing)
+ .rodata.new_game.str1.1
+                0x00c21204        0x0 /tmp/cc7LPbqB.o
+                                  0x4 (size before relaxing)
+ .rodata.cell_cb.str1.1
+                0x00c21204        0x0 /tmp/cc7LPbqB.o
+                                  0x2 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21204        0x0 /tmp/cc7LPbqB.o
+                                  0x9 (size before relaxing)
+ .rodata.opening.0
+                0x00c21204        0x5 /tmp/cc7LPbqB.o
+ .rodata.str1.1
+                0x00c21209        0x0 /tmp/cc7LPbqB.o
+                                  0x3 (size before relaxing)
+ .rodata.LINES  0x00c21209       0x18 /tmp/cc7LPbqB.o
+ .rodata.refresh_time.str1.1
+                0x00c21221        0x0 /tmp/cc1nXo4l.o
+                                  0xa (size before relaxing)
+ .rodata.refresh.str1.1
+                0x00c21221        0x0 /tmp/cc1nXo4l.o
+                                  0xc (size before relaxing)
+ .rodata.refresh_mode.str1.1
+                0x00c21221        0x0 /tmp/cc1nXo4l.o
+                                 0x43 (size before relaxing)
+ .rodata.tick_cb.str1.1
+                0x00c21221        0x0 /tmp/cc1nXo4l.o
+                                 0x31 (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21221        0x0 /tmp/cc1nXo4l.o
+                                  0xd (size before relaxing)
+ .rodata.wipe_all.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                  0x1 (size before relaxing)
+ .rodata.show_stars.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                  0xb (size before relaxing)
+ .rodata.build.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x11 (size before relaxing)
+ .rodata.draw_totp.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x52 (size before relaxing)
+ .rodata.key_cb.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x71 (size before relaxing)
+ .rodata.cat_str.isra.0.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                  0x3 (size before relaxing)
+ .rodata.draw_password.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x2a (size before relaxing)
+ .rodata.list_refresh.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x1b (size before relaxing)
+ .rodata.tick_cb.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0x28 (size before relaxing)
+ .rodata.str1.1
+                0x00c21221        0x0 /tmp/ccralXqX.o
+                                 0xa8 (size before relaxing)
+ *fill*         0x00c21221        0x3 
+ .rodata.map_symbol
+                0x00c21224       0x8c /tmp/ccralXqX.o
+ .rodata.map_upper
+                0x00c212b0       0x8c /tmp/ccralXqX.o
+ .rodata.map_lower
+                0x00c2133c       0x8c /tmp/ccralXqX.o
+ .rodata.H256   0x00c213c8       0x20 /tmp/ccLxLdt2.o
+ .rodata.K256   0x00c213e8      0x100 /tmp/ccLxLdt2.o
+ .rodata.vf_split_keys.str1.1
+                0x00c214e8        0x0 /tmp/cca10NzX.o
+                                 0x12 (size before relaxing)
+                0x00c214e8                        . = ALIGN (0x4)
+                0x00c214e8                        __tb_apps_start = .
+ *(SORT_BY_NAME(.tb_apps.*))
+ .tb_apps.10    0x00c214e8       0x14 /tmp/cc9LYA0s.o
+                0x00c214e8                tb_app_calc
+ .tb_apps.20    0x00c214fc       0x14 /tmp/cckSIu2o.o
+                0x00c214fc                tb_app_g2048
+ .tb_apps.30    0x00c21510       0x14 /tmp/ccO8zvdp.o
+                0x00c21510                tb_app_snake
+ .tb_apps.31    0x00c21524       0x14 /tmp/ccKdqZ54.o
+                0x00c21524                tb_app_mines
+ .tb_apps.32    0x00c21538       0x14 /tmp/cc7LPbqB.o
+                0x00c21538                tb_app_tictactoe
+ .tb_apps.33    0x00c2154c       0x14 /tmp/ccT2Rm4v.o
+                0x00c2154c                tb_app_simon
+ .tb_apps.40    0x00c21560       0x14 /tmp/ccntBYAv.o
+                0x00c21560                tb_app_stopwatch
+ .tb_apps.41    0x00c21574       0x14 /tmp/cc1nXo4l.o
+                0x00c21574                tb_app_timer
+ .tb_apps.42    0x00c21588       0x14 /tmp/cckQEbEx.o
+                0x00c21588                tb_app_convert
+ .tb_apps.43    0x00c2159c       0x14 /tmp/cc5TXaoF.o
+                0x00c2159c                tb_app_dice
+ .tb_apps.44    0x00c215b0       0x14 /tmp/cc0GVe5N.o
+                0x00c215b0                tb_app_counter
+ .tb_apps.50    0x00c215c4       0x14 /tmp/ccE7hcs7.o
+                0x00c215c4                tb_app_files
+ .tb_apps.60    0x00c215d8       0x14 /tmp/ccralXqX.o
+                0x00c215d8                tb_app_vault
+                0x00c215ec                        __tb_apps_end = .
+
+.glue_7         0x00c215ec        0x0
+ .glue_7        0x00c215ec        0x0 linker stubs
+
+.glue_7t        0x00c215ec        0x0
+ .glue_7t       0x00c215ec        0x0 linker stubs
+
+.vfp11_veneer   0x00c215ec        0x0
+ .vfp11_veneer  0x00c215ec        0x0 linker stubs
+
+.v4_bx          0x00c215ec        0x0
+ .v4_bx         0x00c215ec        0x0 linker stubs
+
+.iplt           0x00c215ec        0x0
+ .iplt          0x00c215ec        0x0 /tmp/cc9LYA0s.o
+
+.rel.dyn        0x00c215ec        0x0
+ .rel.iplt      0x00c215ec        0x0 /tmp/cc9LYA0s.o
+
+.data
+ *(.data .data.*)
+
+.igot.plt       0x00c215ec        0x0
+ .igot.plt      0x00c215ec        0x0 /tmp/cc9LYA0s.o
+
+.bss
+ *(.bss .bss.* COMMON)
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), apps must not use writable globals (use lv_mem_alloc state))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.attributes)
+ *(.comment)
+ *(.note*)
+OUTPUT(/home/temp/HomeServer/mp3-player/sdk/build/toolbox.elf elf32-littlearm)
+LOAD linker stubs

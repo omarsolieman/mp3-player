@@ -1,0 +1,2 @@
+Pointer base: 0x00c01588
+Found 384 mappings, 371 runs

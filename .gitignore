@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.git.upstream-clone/
+vault.bin
+*vault*.bin
+.env

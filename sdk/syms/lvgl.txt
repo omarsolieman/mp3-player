@@ -1,0 +1,437 @@
+# LVGL v8.0.2 symbols in stock_yp3_2.0.40.bin (flash mapped at 0x00C00000)
+# format: name 0xADDR confidence note   (functions: Thumb bit NOT set; call with addr|1)
+# --- core: init / display / screens
+lv_init 0x00d68b2c high vendor-modified: takes one uint8 arg stored at 0x8239af (read back by 0xd68b20); lv_init: already inited
+lv_vendor_init_flag_get 0x00d68b20 medium vendor helper returning the byte passed to lv_init
+lv_disp_drv_init 0x00d76120 high drv size 0x38; defaults 320x240, dpi 60
+lv_disp_draw_buf_init 0x00d76150 high (draw_buf, buf1, buf2, size_in_px)
+lv_disp_drv_register 0x00d7616c high creates act/top/sys screens; theme NOT set
+lv_disp_get_default 0x00d7629c high returns *(0x81ce00)
+lv_disp_get_hor_res 0x00d762a8 high NULL=default disp; honours rotation
+lv_disp_get_ver_res 0x00d762d0 high
+lv_disp_get_dpi 0x00d762f8 high returns 60 when no display
+lv_disp_get_next 0x00d7631c high
+lv_disp_get_draw_buf 0x00d76330 high
+lv_disp_get_scr_act 0x00d667dc high lv_scr_act() == lv_disp_get_scr_act(NULL); reads disp+0x10
+lv_disp_get_scr_prev 0x00d66810 high
+lv_disp_get_layer_top 0x00d66844 high
+lv_disp_get_layer_sys 0x00d66878 high
+lv_disp_get_theme 0x00d668ac high returns disp+8 (always NULL in stock fw)
+_lv_refr_get_disp_refreshing 0x00d6d0e4 medium returns *(0x81cdcc)
+_lv_inv_area 0x00d6d006 medium (disp, area)
+lv_theme_get_from_obj 0x00d6d10e high
+lv_theme_apply 0x00d6d124 high
+lv_theme_get_color_primary 0x00d6d14c high falls back to lv_palette_main(LV_PALETTE_BLUE_GREY=17)
+# --- obj
+lv_obj_create 0x00d68ba4 high lv_obj_class_create_obj(&lv_obj_class,parent)+init_obj
+lv_obj_add_flag 0x00d68bbc high
+lv_obj_clear_flag 0x00d68c02 high
+lv_obj_add_state 0x00d68c52 high tail-merged with clear_state body
+lv_obj_clear_state 0x00d68c60 high
+lv_obj_has_flag 0x00d68c70 high
+lv_obj_has_flag_any 0x00d68c7e high
+lv_obj_get_state 0x00d68c8a high
+lv_obj_get_group 0x00d68c8e high
+lv_obj_allocate_spec_attr 0x00d692a8 high
+lv_obj_check_type 0x00d69314 high
+lv_obj_constructor 0x00d688b6 high static (lv_obj_class.constructor_cb)
+lv_obj_event 0x00d68c96 high static (lv_obj_class.event_cb)
+lv_obj_destructor 0x00d69240 high static (lv_obj_class.destructor_cb)
+lv_obj_class_create_obj 0x00d69344 high (class_p, parent) -> obj; must be followed by lv_obj_class_init_obj
+lv_obj_class_init_obj 0x00d6947a high
+_lv_obj_destruct 0x00d69438 high
+lv_obj_is_editable 0x00d69452 high
+lv_obj_is_group_def 0x00d69466 high
+lv_obj_construct 0x00d69320 high static recursive
+lv_obj_draw_dsc_init 0x00d69ad0 high memset 0x48
+_lv_obj_get_ext_draw_size 0x00d69ae0 high
+lv_obj_refresh_ext_draw_size 0x00d69aea high
+# --- obj pos / layout
+lv_obj_set_width 0x00d69b72 high
+lv_obj_set_height 0x00d69ba2 high
+lv_obj_set_size 0x00d69bd2 high (obj,w,h)
+lv_obj_is_layout_positioned 0x00d69be8 high
+lv_obj_set_x 0x00d69c1c high
+lv_obj_set_y 0x00d69c54 high
+lv_obj_set_pos 0x00d69c8c high (obj,x,y)
+lv_obj_mark_layout_as_dirty 0x00d69ca2 high
+lv_obj_set_layout 0x00d69cce high
+lv_layout_register 0x00d69ce4 high
+lv_obj_set_align 0x00d69d54 high
+lv_obj_align 0x00d69d5a high (obj,align,x_ofs,y_ofs); lv_obj_center(o) == lv_obj_align(o,LV_ALIGN_CENTER=9,0,0)
+lv_obj_get_coords 0x00d69d76 high
+lv_obj_get_x 0x00d69d90 high
+lv_obj_get_y 0x00d69dc8 high
+lv_obj_get_y2 0x00d69e00 high
+lv_obj_get_width 0x00d69e16 high
+lv_obj_get_height 0x00d69e22 high
+lv_obj_get_content_width 0x00d69e2e high
+lv_obj_get_content_height 0x00d69e62 high
+lv_obj_get_content_coords 0x00d69e96 high
+lv_obj_get_self_width 0x00d69f02 high
+lv_obj_get_self_height 0x00d69f1e high
+lv_obj_refresh_self_size 0x00d69f3a high
+lv_obj_move_children_by 0x00d69f72 high
+lv_obj_area_is_visible 0x00d69fdc high
+lv_obj_invalidate_area 0x00d6a090 high
+lv_obj_invalidate 0x00d6a0c4 high
+lv_obj_move_to 0x00d6a100 medium
+lv_obj_refr_pos 0x00d6a22e high
+lv_obj_is_visible 0x00d6a452 high
+lv_obj_set_ext_click_area 0x00d6a48e high
+lv_obj_get_click_area 0x00d6a49e high
+lv_obj_hit_test 0x00d6a4d0 high
+lv_clamp_width 0x00d6a512 medium pct-aware clamp helper
+lv_obj_refr_size 0x00d6a574 high
+layout_update_core 0x00d6a834 high static
+lv_obj_update_layout 0x00d6a8b8 high
+lv_obj_align_to 0x00d6a8ec high (obj,base,align,x_ofs,y_ofs)
+# --- obj scroll
+scroll_by_raw 0x00d6ac4e high static
+lv_obj_set_scrollbar_mode 0x00d6ac8e high
+lv_obj_set_scroll_dir 0x00d6acb6 high
+lv_obj_set_scroll_snap_x 0x00d6acd4 medium
+lv_obj_get_scrollbar_mode 0x00d6ad00 high
+lv_obj_get_scroll_dir 0x00d6ad10 high
+lv_obj_get_scroll_snap_x 0x00d6ad20 medium
+lv_obj_get_scroll_snap_y 0x00d6ad2c medium
+lv_obj_get_scroll_x 0x00d6ad38 high
+lv_obj_get_scroll_y 0x00d6ad60 high
+lv_obj_scroll_by 0x00d6b008 medium
+lv_obj_scroll_to_x 0x00d6b3dc high
+lv_obj_scroll_to_y 0x00d6b464 high
+lv_obj_scroll_to 0x00d6b4b4 high (obj,x,y,anim)
+lv_obj_scroll_to_view 0x00d6b4d0 medium
+lv_obj_scrollbar_invalidate 0x00d6bb38 medium
+lv_obj_readjust_scroll 0x00d6bb7c medium
+# --- obj style
+_lv_obj_style_init 0x00d6bd94 high
+lv_obj_refresh_style 0x00d6bda0 high (obj,selector,prop)
+lv_obj_add_style 0x00d6be4c high (obj,style,selector)
+lv_obj_report_style_change 0x00d6bf34 high
+lv_obj_remove_style 0x00d6c0f4 high (obj,style|NULL,selector)
+lv_obj_enable_style_refresh 0x00d6c298 high
+lv_obj_get_style_prop 0x00d6c2a4 high (obj,part,prop) -> lv_style_value_t
+lv_obj_set_local_style_prop 0x00d6c47c high (obj,prop,value,selector); all lv_obj_set_style_* inline wrappers end here (get_local_style inlined)
+lv_obj_get_local_style_prop 0x00d6c58c high (obj,prop,value*,selector)
+lv_obj_remove_local_style_prop 0x00d6c5c2 high
+_lv_obj_style_create_transition 0x00d6c600 high
+_lv_obj_style_state_compare 0x00d6c75c high
+lv_obj_style_get_selector_state 0x00d6c98e high
+lv_obj_style_get_selector_part 0x00d6c992 high
+lv_obj_set_style_width 0x00d6c998 high out-of-line copy of inline helper (obj,value,selector)
+lv_obj_set_style_height 0x00d6c9a4 high
+lv_obj_set_style_x 0x00d6c9b0 high
+lv_obj_set_style_y 0x00d6c9bc high
+lv_obj_set_style_align 0x00d6c9c8 high
+lv_obj_set_style_pad_top 0x00d6c9d4 high
+lv_obj_set_style_pad_bottom 0x00d6c9e0 high
+lv_obj_set_style_pad_left 0x00d6c9ec high
+lv_obj_set_style_pad_right 0x00d6c9f8 high
+lv_obj_set_style_pad_row 0x00d6ca04 high
+lv_obj_set_style_pad_column 0x00d6ca10 high
+lv_obj_set_style_radius 0x00d6ca1c high
+lv_obj_set_style_opa 0x00d6ca26 high
+lv_obj_set_style_layout 0x00d6ca32 high
+lv_obj_set_style_base_dir 0x00d6ca3e high
+lv_obj_set_style_bg_color 0x00d6ca4a high color passed as uint16 (LV_COLOR_16_SWAP=1 encoding)
+lv_obj_set_style_bg_opa 0x00d6ca6c high
+lv_obj_set_style_bg_img_src 0x00d6ca76 high
+lv_obj_set_style_border_color 0x00d6ca80 high
+lv_obj_set_style_border_opa 0x00d6caa2 high
+lv_obj_set_style_border_width 0x00d6caac high
+lv_obj_set_style_border_side 0x00d6cab8 high
+lv_obj_set_style_text_color 0x00d6cac2 high
+lv_obj_set_style_text_font 0x00d6cae6 high
+lv_obj_set_style_text_align 0x00d6caf2 high
+lv_obj_set_style_outline_width 0x00d6cafe high
+lv_obj_set_style_outline_pad 0x00d6cb0a high
+# --- obj tree
+lv_obj_get_screen 0x00d6cb50 high
+lv_obj_get_disp 0x00d6cb5c high
+lv_obj_get_parent 0x00d6cbc0 high
+lv_obj_get_child 0x00d6cbc6 high (obj,int32 id; negative = from end)
+lv_obj_get_child_cnt 0x00d6cbe4 high
+lv_obj_get_child_id 0x00d6cbec high
+obj_del_core 0x00d6cc24 high static
+lv_obj_del 0x00d6cd14 high
+lv_obj_clean 0x00d6cd8c high
+lv_obj_set_parent 0x00d6cdbc high
+# --- events
+lv_obj_event_base 0x00d668b8 high
+event_send_core 0x00d668e4 high static
+lv_event_send 0x00d669a8 high (obj,code,param)
+lv_event_get_target 0x00d669e8 high e+0
+lv_event_get_code 0x00d669ec high e+8 (uint8)
+lv_event_get_param 0x00d669f0 high e+0x10
+lv_event_get_user_data 0x00d669f4 high e+0xc
+lv_obj_add_event_cb 0x00d66a1c high (obj,cb,filter,user_data)
+lv_obj_remove_event_cb 0x00d66a9c high
+lv_obj_remove_all_event_cb 0x00d66b2c medium name from __func__; (no remove_event_dsc found)
+lv_event_get_indev 0x00d66bbc high
+# --- groups / indev
+lv_group_get_indev_static 0x00d66c2c medium static get_indev()
+_lv_group_init 0x00d66d54 high
+lv_group_create 0x00d66d60 high
+lv_group_del 0x00d66dc0 high
+lv_group_set_default 0x00d66e18 high
+lv_group_get_default 0x00d66e24 high
+lv_group_remove_all_objs 0x00d66e30 high
+lv_group_focus_next 0x00d66e7c high
+lv_group_focus_prev 0x00d66e94 high
+lv_group_add_obj 0x00d66ed4 high
+lv_group_remove_obj 0x00d66f70 high
+lv_group_get_focused 0x00d67000 high
+lv_group_send_data 0x00d6700a high
+lv_group_set_editing 0x00d67026 high
+lv_group_focus_obj 0x00d67068 high
+lv_group_get_editing 0x00d670f2 high
+lv_group_get_obj_count 0x00d670fc high thunk to _lv_ll_get_len
+lv_indev_get_act 0x00d671e0 high
+lv_indev_get_type 0x00d671ec high
+lv_indev_reset 0x00d671f4 high
+lv_indev_reset_long_press 0x00d67288 high
+lv_indev_set_group 0x00d672a2 high
+lv_indev_get_point 0x00d672b2 high
+lv_indev_get_gesture_dir 0x00d672e4 medium could be get_scroll_dir (both pointer-only bitfields)
+lv_indev_get_scroll_obj 0x00d67300 medium
+lv_indev_get_vect 0x00d67316 high
+lv_indev_get_obj_act 0x00d67344 high
+lv_indev_search_obj 0x00d67350 high
+lv_indev_read_timer_cb 0x00d6772c high
+lv_indev_drv_init 0x00d76338 high drv size 0x20
+lv_indev_drv_register 0x00d76358 high
+lv_indev_get_next 0x00d763e4 high
+_lv_indev_read 0x00d763f8 high
+# --- tick / timer / anim
+lv_tick_inc 0x00d76458 high (tick_period_ms); no static caller found
+lv_tick_get 0x00d76470 high
+lv_tick_elaps 0x00d7648c high
+_lv_timer_core_init 0x00d78a08 high
+lv_timer_create 0x00d78a24 high (cb,period,user_data)
+lv_timer_del 0x00d78a94 high
+lv_timer_handler 0x00d78ab8 high
+lv_timer_resume 0x00d78c62 high clears paused bit (+0x14)
+lv_timer_ready 0x00d78c6c high
+_lv_anim_core_init 0x00d76660 high
+lv_anim_init 0x00d76694 high lv_anim_t size 0x44
+lv_anim_del 0x00d766c8 high (var,exec_cb)
+lv_anim_start 0x00d7671c high
+lv_anim_get 0x00d767d4 high
+lv_anim_speed_to_time 0x00d76800 high
+# --- memory / misc
+lv_mem_init 0x00d77b04 high TLSF pool 0x876000, LV_MEM_SIZE 0xa000
+lv_mem_free 0x00d77b20 high
+lv_mem_monitor 0x00d77b3c high
+lv_mem_alloc 0x00d77b8c high
+lv_mem_realloc 0x00d77c04 high
+lv_mem_buf_get 0x00d77c5c high
+lv_mem_buf_release 0x00d77d5c high
+lv_snprintf 0x00d784a4 high
+lv_vsnprintf 0x00d7804c high
+_lv_log_add 0x00d77940 high (level,file,line,func,fmt,...)
+_lv_ll_init 0x00d777f2 high
+_lv_ll_ins_head 0x00d77802 high
+_lv_ll_ins_tail 0x00d77838 medium
+_lv_ll_remove 0x00d77870 high
+_lv_ll_clear 0x00d778c0 high
+_lv_ll_get_head 0x00d778e4 high
+_lv_ll_get_tail 0x00d778ea high
+_lv_ll_get_next 0x00d778f0 high
+_lv_ll_get_prev 0x00d778f8 high
+_lv_ll_get_len 0x00d778fe high
+lv_palette_main 0x00d7754c high
+lv_palette_lighten 0x00d7758c high
+lv_palette_darken 0x00d775ec high
+_lv_txt_set_text_vfmt 0x00d79a7c high
+lv_txt_get_size 0x00d79ba4 high
+lv_fs_open 0x00d77700 high
+# --- styles (lv_style_t is 8 bytes; no sentinel)
+lv_style_init 0x00d784c2 high memset(style,0,8)
+lv_style_reset 0x00d784c8 high
+lv_style_register_prop 0x00d78510 medium
+lv_style_remove_prop 0x00d78520 high
+lv_style_get_prop 0x00d7860c high
+lv_style_transition_dsc_init 0x00d78664 high
+lv_style_prop_get_default 0x00d78690 high
+lv_style_is_empty 0x00d78724 medium
+_lv_style_get_prop_group 0x00d7872e high
+lv_style_set_prop 0x00d7873c high (style,prop,value)
+lv_style_set_width 0x00d78838 high out-of-line setters (style,value)
+lv_style_set_max_width 0x00d78842 high
+lv_style_set_height 0x00d7884c high
+lv_style_set_max_height 0x00d78856 high
+lv_style_set_transform_width 0x00d78860 high
+lv_style_set_pad_top 0x00d7886a high
+lv_style_set_pad_bottom 0x00d78874 high
+lv_style_set_pad_left 0x00d7887e high
+lv_style_set_pad_right 0x00d78888 high
+lv_style_set_pad_row 0x00d78892 high
+lv_style_set_pad_column 0x00d7889c high
+lv_style_set_radius 0x00d788a6 high
+lv_style_set_clip_corner 0x00d788ae high
+lv_style_set_color_filter_dsc 0x00d788b6 high
+lv_style_set_color_filter_opa 0x00d788be high
+lv_style_set_anim_time 0x00d788c6 high
+lv_style_set_transition 0x00d788ce high
+lv_style_set_bg_color 0x00d788d6 high
+lv_style_set_bg_opa 0x00d788e8 high
+lv_style_set_bg_grad_color 0x00d788f0 high
+lv_style_set_bg_img_src 0x00d78902 high
+lv_style_set_border_color 0x00d7890a high
+lv_style_set_border_width 0x00d7891c high
+lv_style_set_border_side 0x00d78926 high
+lv_style_set_border_post 0x00d7892e high
+lv_style_set_text_color 0x00d78936 high
+lv_style_set_text_font 0x00d7894a high
+lv_style_set_text_line_space 0x00d78954 high
+lv_style_set_text_align 0x00d7895e high
+lv_style_set_outline_width 0x00d78968 high
+lv_style_set_outline_color 0x00d78972 high
+lv_style_set_outline_opa 0x00d78984 high
+lv_style_set_outline_pad 0x00d7898e high
+lv_style_set_shadow_ofs_y 0x00d789a2 high
+lv_style_set_shadow_spread 0x00d789ac high
+lv_style_set_shadow_color 0x00d789b6 high
+lv_style_set_line_width 0x00d789c8 high
+lv_style_set_line_color 0x00d789d2 high
+lv_style_set_arc_rounded 0x00d789ee high
+lv_style_set_arc_color 0x00d789f6 high
+# --- flex layout
+lv_obj_set_flex_flow 0x00d71070 high
+lv_obj_set_flex_align 0x00d710c0 high (obj,main,cross,track)
+lv_obj_set_flex_grow 0x00d71108 high
+# --- fonts
+lv_font_get_glyph_dsc 0x00d75e90 high tail-calls font->get_glyph_dsc
+lv_font_get_glyph_width 0x00d75e9c high
+lv_font_get_bitmap_fmt_txt 0x00d75fac high pointer in every built-in font struct
+lv_font_get_glyph_dsc_fmt_txt 0x00d75fdc high
+# --- widgets
+lv_label_create 0x00d7dcc0 high
+lv_label_set_text 0x00d7e76c high
+lv_label_set_text_fmt 0x00d7e82c high varargs
+lv_label_set_text_static 0x00d7e8a8 high
+lv_label_set_long_mode 0x00d7e8dc high WRAP0 DOT1 SCROLL2 SCROLL_CIRCULAR3 CLIP4
+lv_label_set_recolor 0x00d7e990 high
+lv_label_set_text_sel_start 0x00d7dcd8 high
+lv_label_get_text 0x00d7dce4 high
+lv_label_get_text_selection_start 0x00d7ee84 high
+lv_label_get_text_selection_end 0x00d7ee88 high
+lv_label_refr_text 0x00d7e230 high (lvgl_auto.txt called this lv_label_set_dot_tmp: wrong, it is the static refr_text that inlines it)
+lv_label_get_letter_pos 0x00d7dce8 high
+lv_label_get_letter_on 0x00d7df58 high
+lv_label_is_char_under_pos 0x00d7ec94 high
+lv_label_ins_text 0x00d7ee8c high
+lv_label_constructor 0x00d7e944 high
+lv_label_destructor 0x00d7dbe6 high
+lv_label_event 0x00d7e9b4 high
+lv_btn_create 0x00d7b294 high
+lv_btn_constructor 0x00d7b278 high
+lv_btnmatrix_create 0x00d7bb9c high
+lv_btnmatrix_set_map 0x00d7bbb4 high NULL check then b.w body at 0xd7b898
+lv_btnmatrix_set_map_body 0x00d7b898 high
+lv_btnmatrix_set_ctrl_map 0x00d7bbbc high
+lv_btnmatrix_clear_btn_ctrl 0x00d7bbd6 high
+lv_btnmatrix_clear_btn_ctrl_all 0x00d7bbf6 high
+lv_btnmatrix_set_btn_ctrl 0x00d7bc16 high
+lv_btnmatrix_set_btn_ctrl_all 0x00d7bc50 high
+lv_btnmatrix_get_selected_btn 0x00d7bc70 high returns btn_id_sel (+0x32), 0xffff = none
+lv_btnmatrix_get_btn_text 0x00d7bc74 high
+lv_btnmatrix_has_btn_ctrl 0x00d7bccc high
+make_one_button_checked 0x00d7bce6 high static
+lv_btnmatrix_set_one_checked 0x00d7c188 high
+lv_btnmatrix_constructor 0x00d7bb74 high
+lv_btnmatrix_event 0x00d7bd10 high
+lv_textarea_create 0x00d811d8 high
+lv_textarea_set_cursor_pos 0x00d811f0 high
+lv_textarea_set_one_line 0x00d81372 high
+lv_textarea_set_accepted_chars 0x00d813d2 high
+lv_textarea_set_max_length 0x00d813d6 high
+lv_textarea_get_text 0x00d813da high
+lv_textarea_get_label 0x00d813ec high
+lv_textarea_get_cursor_pos 0x00d813f0 high
+lv_textarea_get_one_line 0x00d813f4 high
+lv_textarea_clear_selection 0x00d813fe high
+lv_textarea_add_text 0x00d81438 high
+lv_textarea_add_char 0x00d815e0 high
+lv_textarea_del_char 0x00d81748 high
+lv_textarea_del_char_forward 0x00d8182c high
+lv_textarea_set_text 0x00d8184c high
+lv_textarea_cursor_right 0x00d819b0 high
+lv_textarea_cursor_left 0x00d819b8 high
+lv_textarea_cursor_down 0x00d819c4 high
+lv_textarea_cursor_up 0x00d81a22 high
+lv_textarea_constructor 0x00d812f4 high
+lv_textarea_event 0x00d81a74 high
+lv_keyboard_create 0x00d74858 high
+lv_keyboard_set_textarea 0x00d74870 high
+lv_keyboard_set_map 0x00d74894 high (kb,mode,map,ctrl_map)
+lv_keyboard_constructor 0x00d745e0 high
+lv_keyboard_def_event_cb 0x00d74648 high registered by constructor for VALUE_CHANGED
+lv_bar_create 0x00d7b124 high
+lv_bar_set_value 0x00d7b13c high (obj,int32 value,anim)
+lv_bar_set_range 0x00d7b1f2 high
+lv_bar_get_value 0x00d7b246 high
+lv_img_create 0x00d7d228 high
+lv_img_set_src 0x00d7d240 high
+lv_dropdown_create 0x00d7c768 high
+lv_dropdown_get_selected 0x00d7c91c medium
+lv_dropdown_get_selected_str 0x00d7c920 high
+lv_dropdown_open 0x00d7c998 high
+lv_dropdown_close 0x00d7cbf0 high
+lv_roller_create 0x00d7f4e0 high
+lv_roller_set_options 0x00d7f4f8 high (obj,options,mode)
+lv_roller_set_selected 0x00d7f638 medium
+lv_roller_set_visible_row_count 0x00d7fa8c high
+lv_roller_get_selected 0x00d7fac8 high
+lv_roller_get_option_cnt 0x00d7fae8 high
+lv_switch_create 0x00d804fc high
+lv_led_create 0x00d74b0c high
+lv_tabview_create 0x00d759cc high (parent,tab_pos,tab_size)
+# --- remaining auto names (verified by __func__ strings)
+lv_draw_mask_add 0x00d6d494 high
+_lv_img_cache_open 0x00d6fc10 high
+lv_img_decoder_built_in_info 0x00d6fcb8 high
+lv_img_decoder_open 0x00d703d0 high
+lv_img_decoder_create 0x00d704f0 high
+_lv_img_decoder_init 0x00d7053c high
+lv_tlsf_add_pool 0x00d79228 high
+lv_tlsf_create 0x00d792b0 high
+lv_tlsf_free 0x00d79358 high
+lv_tlsf_realloc 0x00d79428 high
+lv_tlsf_malloc 0x00d7932e medium
+lv_imgshow_init 0x00d81eb4 high vendor extension, not upstream LVGL
+lv_imgshow_deinit 0x00d81f98 high vendor extension
+# --- data objects
+lv_obj_class 0x00cd2264 high data size 0x24
+lv_arc_class 0x00cd8ae0 high data no lv_arc_create in image
+lv_bar_class 0x00cd8afc high data
+lv_btn_class 0x00cd8b18 high data
+lv_btnmatrix_class 0x00cd8b54 high data
+lv_checkbox_class 0x00cd8bf4 high data no create fn
+lv_dropdown_class 0x00cd8c70 high data
+lv_dropdownlist_class 0x00cd8d34 high data
+lv_img_class 0x00cd8d68 high data
+lv_label_class 0x00cd8ec8 high data
+lv_line_class 0x00cd8f94 high data no create fn
+lv_roller_class 0x00cd8fc8 high data
+lv_roller_label_class 0x00cd9014 high data
+lv_slider_class 0x00cd9064 high data no create fn
+lv_switch_class 0x00cd9080 high data
+lv_table_class 0x00cd909c high data no create fn
+lv_textarea_class 0x00cd9120 high data
+lv_calendar_class 0x00cd2d6c medium data base btnmatrix, size 0x1d0
+lv_chart_class 0x00cd3114 medium data
+lv_colorwheel_class 0x00cd31c8 medium data
+lv_keyboard_class 0x00cd355c high data
+lv_led_class 0x00cd35ac high data
+lv_meter_class 0x00cd361c medium data
+lv_spinbox_class 0x00cd3654 medium data base textarea
+lv_tabview_class 0x00cd368c high data
+lv_tileview_class 0x00cd36a8 medium data
+lv_tileview_tile_class 0x00cd36c4 medium data
+lv_win_class 0x00cd36e0 medium data
+lv_font_montserrat_16 0x00cd796c high data only upstream font (ASCII 0x20-0x7e + 62 LV_SYMBOLs)
+yp3_font_main_13 0x00ca3214 medium data vendor font (custom get_glyph_dsc 0xd4865a in app code), line_height 13; used by UI labels
+lv_disp_def_ptr 0x0081ce00 high data RAM: lv_disp_t * default display
+lv_btnmatrix_def_map 0x00819cd0 medium data RAM copy

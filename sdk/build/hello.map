@@ -1,0 +1,111 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cc8mWqHn.o
+ .data          0x00000000        0x0 /tmp/cc8mWqHn.o
+ .bss           0x00000000        0x0 /tmp/cc8mWqHn.o
+ .comment       0x00000000       0x3a /tmp/cc8mWqHn.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc8mWqHn.o
+ .text          0x00000000        0x0 /tmp/ccQGI5Vf.o
+ .data          0x00000000        0x0 /tmp/ccQGI5Vf.o
+ .bss           0x00000000        0x0 /tmp/ccQGI5Vf.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/ccQGI5Vf.o
+ .text          0x00000000        0x0 /tmp/ccsZlLtB.o
+ .data          0x00000000        0x0 /tmp/ccsZlLtB.o
+ .bss           0x00000000        0x0 /tmp/ccsZlLtB.o
+ .comment       0x00000000       0x3a /tmp/ccsZlLtB.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccsZlLtB.o
+ .text          0x00000000        0x0 /tmp/cczyB2oX.o
+ .data          0x00000000        0x0 /tmp/cczyB2oX.o
+ .bss           0x00000000        0x0 /tmp/cczyB2oX.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/cczyB2oX.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+APPFLASH         0x00c30000         0x001cc000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00c30000                        APP_FLASH_BASE = 0xc30000
+LOAD /tmp/cc8mWqHn.o
+LOAD /tmp/ccQGI5Vf.o
+LOAD /tmp/ccsZlLtB.o
+LOAD /tmp/cczyB2oX.o
+LOAD /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+                0x00c30000                        APP_FLASH_BASE = DEFINED (APP_FLASH_BASE)?APP_FLASH_BASE:0xdc4000
+
+.text           0x00c30000      0x270
+ *(.yp3_header)
+ .yp3_header    0x00c30000       0x14 /tmp/cc8mWqHn.o
+                0x00c30000                yp3_app_header
+ *(.text .text.*)
+ .text.lv_color_hex
+                0x00c30014       0x1e /tmp/cc8mWqHn.o
+ .text.back_cb  0x00c30032        0xc /tmp/cc8mWqHn.o
+ *fill*         0x00c3003e        0x2 
+ .text.count_cb
+                0x00c30040       0x24 /tmp/cc8mWqHn.o
+ .text.button   0x00c30064       0x56 /tmp/cc8mWqHn.o
+ *fill*         0x00c300ba        0x2 
+ .text.app_main
+                0x00c300bc      0x154 /tmp/cc8mWqHn.o
+ .text.yp3_reply_entry
+                0x00c30210        0x8 /tmp/ccQGI5Vf.o
+                0x00c30210                yp3_reply_entry
+ .text.yp3_reply
+                0x00c30218       0x1a /tmp/ccsZlLtB.o
+                0x00c30218                yp3_reply
+ *(.rodata .rodata.*)
+ .rodata.count_cb.str1.1
+                0x00c30232       0x3b /tmp/cc8mWqHn.o
+                                  0x9 (size before relaxing)
+ .rodata.app_main.str1.1
+                0x00c3026d        0x0 /tmp/cc8mWqHn.o
+                                 0x2c (size before relaxing)
+ .rodata.str1.1
+                0x00c3026d        0x0 /tmp/cc8mWqHn.o
+                                  0x6 (size before relaxing)
+                0x00c30270                        . = ALIGN (0x4)
+ *fill*         0x00c3026d        0x3 
+
+.glue_7         0x00c30270        0x0
+ .glue_7        0x00c30270        0x0 linker stubs
+
+.glue_7t        0x00c30270        0x0
+ .glue_7t       0x00c30270        0x0 linker stubs
+
+.vfp11_veneer   0x00c30270        0x0
+ .vfp11_veneer  0x00c30270        0x0 linker stubs
+
+.v4_bx          0x00c30270        0x0
+ .v4_bx         0x00c30270        0x0 linker stubs
+
+.iplt           0x00c30270        0x0
+ .iplt          0x00c30270        0x0 /tmp/cc8mWqHn.o
+
+.rel.dyn        0x00c30270        0x0
+ .rel.iplt      0x00c30270        0x0 /tmp/cc8mWqHn.o
+
+.data
+ *(.data .data.*)
+
+.igot.plt       0x00c30270        0x0
+ .igot.plt      0x00c30270        0x0 /tmp/cc8mWqHn.o
+
+.bss
+ *(.bss .bss.* COMMON)
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), apps must not use writable globals (use lv_mem_alloc state))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.attributes)
+ *(.comment)
+ *(.note*)
+OUTPUT(/home/temp/HomeServer/mp3-player/sdk/build/hello.elf elf32-littlearm)
+LOAD linker stubs

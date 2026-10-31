@@ -1,0 +1,4 @@
+# Lets the logged-in user talk to the Smartlink player without sudo.
+# Install (optional):  sudo cp 99-smartlink.rules /etc/udev/rules.d/ && sudo udevadm control --reload
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="301a", ATTRS{idProduct}=="2800", MODE="0660", TAG+="uaccess"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="301a", ATTRS{idProduct}=="2801", MODE="0660", TAG+="uaccess"

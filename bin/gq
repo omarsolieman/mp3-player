@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "$HOME/.local/share/uv/tools/pyghidra-mcp/bin/python" -I "$(dirname "$0")/gq.py" "$@" 2>&1 | grep -vE "^(INFO|WARN) |^Picked up|pyghidra|^$"

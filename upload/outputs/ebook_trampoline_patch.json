@@ -1,0 +1,14 @@
+{
+  "ptr_base": "0xc01588",
+  "trampoline_file_off": "0x1c4000",
+  "trampoline_virtual": "0xdc5588",
+  "trampoline_thumb_ptr": "0xdc5589",
+  "label_ptr_file_off": "0x54038",
+  "original_label_bytes": "5f43c500",
+  "new_label_bytes": "8955dc00",
+  "patched_fw": "jointbees_trampoline_ebook.bin",
+  "sector_patch_files": [
+    "patch_sector_001c4000.bin",
+    "patch_sector_00054000.bin"
+  ]
+}

@@ -1,0 +1,13 @@
+; Disassembly of firmware at file offset 0x001fc000, size 4096
+001fc000:	add     	r2, sp, #0x154
+001fc002:	strb    	r7, [r7, #0xf]
+001fc004:	usat    	r6, #0x1f, sb, lsl #2
+001fc008:	lsls    	r0, r0, #4
+001fc00a:	lsls    	r0, r0, #0x1c
+001fc00c:	strb    	r2, [r4, #0x11]
+001fc00e:	str     	r7, [r3, #0x14]
+001fc010:	str     	r4, [r4, #0x44]
+001fc012:	ldr     	r7, [sp, #0x1c8]
+001fc014:	ldm     	r1, {r0, r1, r3, r6, r7}
+001fc016:	ldrb    	r5, [r7, #0xf]
+001fc018:	strb    	r4, [r5, r7]

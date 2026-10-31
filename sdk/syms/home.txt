@@ -1,0 +1,12 @@
+# Home-screen (page 1) symbols for stock_yp3_2.0.40.bin. Format: name 0xADDR confidence note
+# Evidence: notes/home.md (page_home_create 0xD51494, its event cb 0xD5135C, reply 0xD5196C).
+# --- functions ---
+# page_home_create's gesture branch (0xD513D0) calls this on lv_indev_get_act() and tests bit0 (LEFT) /
+# bit1 (RIGHT). It returns indev byte +0x40 >> 4, the gesture_dir nibble of LVGL 8.0.2's pointer proc.
+# (lvgl.txt maps lv_indev_get_gesture_dir to 0xd672e4, which returns the low nibble instead.)
+yp3_indev_gesture_dir 0x00D672DC high lv_dir_t f(lv_indev_t*) = gesture direction, as used by the stock home
+# --- data (stock home tables, read by page_home_create from 0xD51810/0xD51814) ---
+yp3_home_icons 0x00C48664 high data 11 x const lv_img_dsc_t* (29x29, CF 10 = indexed 8-bit), index = main-menu item
+yp3_home_icon_pos 0x00C48690 high data 9 x {int16 x, y}: grid positions (9,16) (48,16) (87,16) / y 60 / y 104
+yp3_home_label_ids 0x00C486B4 high data 11 x u32 lang_str ids (item + 1)
+yp3_home_bg 0x00CC2208 high data lv_img_dsc_t 128x160 home background (CF 10)

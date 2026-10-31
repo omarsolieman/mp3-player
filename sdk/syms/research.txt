@@ -1,0 +1,90 @@
+# YP3 firmware 2.0.40: app-facing services found by offline RE (see notes/research.md). Not tested on hardware.
+# Format: name 0xADDR confidence note. Functions WITHOUT the Thumb bit (call addr|1). Data entries marked "data".
+# --- tasks / messaging ---
+send_task_msg 0x00D1F838 medium void send_task_msg(u8 task_id, const u32 payload[2]): posts {7,task,3,..} 0x20-byte msg (key manager -> media/presenter)
+# --- playback (MediaTask commands) ---
+audio_send_media_cmd 0x00D22048 high void audio_send_media_cmd(const u8 req[16], u8 cmd): queue cmd to MediaTask (id 8); req={u8 playlist,pad3,u32 index,u32 time/param,u32 param}; view-task safe
+audio_cmd_cur 0x00D220E0 high void audio_cmd_cur(u8 cmd): cmd with current playlist/index/time; 1 stop,2 pause,3 resume,4 prev,5 next
+audio_send_empty_cmd 0x00D220B0 high void audio_send_empty_cmd(u8 cmd): cmd with zero req (e.g. 0xB re-apply volume)
+audio_send_speed 0x00D22110 medium sends cmd 7 (speed) with pstr_audio+0xC
+audio_play_from 0x00D24C0C high void audio_play_from(u32 sec): cmd 0 play current playlist/index from sec
+audio_alarm_stop 0x00D2A4EC high cmd 0x1D sub 4: stop tone/alarm playback
+pstr_enter_page33 0x00D2A5E0 high alarm ringing page: audio_cmd_cur(1) then cmd 0x1D sub 2 (TONE index 0); reference for tone play
+media_status 0x00D647AC high u8 media_status(void): 0 idle,1 play,2 pause,0x10-0x12 BT,0x50 tone/alarm (mask &0xEF)
+media_ctx 0x0081CBB0 high data MediaTask state: +0 status,+4 player handle,+0x10 playlist,+0x14 count,+0x18 index
+pstr_audio 0x0081BAC8 high data presenter audio state: +0 playlist,+1 loop bits,+4 pos s,+8 duration s,+0xC speed,+0x16 AB,+0x20 index,+0x24 count (updated on every media reply)
+audio_get_pos 0x00D225E8 high u32: pstr_audio+4 (seconds)
+audio_get_index 0x00D2257C high u32: pstr_audio+0x20
+audio_get_playlist 0x00D22634 high u8: pstr_audio+0
+audio_get_count 0x00D22628 high u32: pstr_audio+0x24
+audio_get_title 0x00D222E0 medium int audio_get_title(playlist, index, char *buf/*0xFF*/, 1) -> 1 ok; media DB query in caller's task
+audio_get_path 0x00D22444 medium int audio_get_path(playlist, index, char *buf/*0xFF*/) -> 1 ok; media DB query
+pstr_register_media_cb 0x00D326F8 high void (fn(u8 *reply)): presenter calls fn(msg+8) for each media reply (PreTask context)
+pstr_media_cb_ptr 0x0081CA20 high data current presenter media callback pointer
+# --- volume ---
+sys_ctx 0x0081BA80 high data system/key-manager state: +0 key run status,+0x28 output type,+0x2C spk volume,+0x30 BT volume,+0x38 phone volume (u32 0..100)
+vol_step 0x00D1F598 high int vol_step(int key): 0x20 +5 / 0x36 -5 on current output volume, returns new value (does not apply)
+vol_get_by_type 0x00D1F9E8 high u32 vol_get_by_type(int type): 2 BT,3 phone,else speaker
+vol_media_getter 0x00D21DC4 high u32 (void): volume | type<<16, registered as MediaTask volume source
+volume_nv_save 0x00D21B98 high writes NV audio_volume (4 x u32 from sys_ctx+0x2C)
+volume_nv_read 0x00D21C08 high reads NV audio_volume into sys_ctx+0x2C (defaults 100/90/60/60)
+# --- sound / tone / pcm ---
+tone_lookup 0x00D8B38C high (?, u32 index, u32 *flash_off, u32 *len): TONE partition dir {u32 size,name\0}..., data at +0x400
+tone_stream_new 0x00D8B45C medium creates the TONE-partition stream object used by the player when URL is NULL
+pa_set 0x00D64800 medium void pa_set(int on): speaker amplifier on/off message (0x55/0xAA)
+audio_loopback_test 0x00D1CDAC high reference: dev_open("/dev/audio1"/"/dev/audio0", 0, &cfg{ch 2,2 bytes,16000,128 frames,2,...}), dev_read/dev_write frames
+dev_open 0x00D830C8 high void* dev_open(const char *name, int flags, void *cfg); returns existing handle if already open
+dev_close 0x00D83138 high int dev_close(void **h)
+dev_read 0x00D83160 high int dev_read(void *h, void *buf, u32 n, u32 flags) (audio: n = frames)
+dev_write 0x00D83182 high int dev_write(void *h, const void *buf, u32 n, u32 flags) (audio: n = frames, blocking)
+dev_ioctl 0x00D831A4 high int dev_ioctl(void *h, u32 cmd, void *arg)
+# --- RTC ---
+clock_get 0x00D5DFF8 high void clock_get(rtc_time_t *out): copy 10-byte cache {u16 yy,u8 mon,u8 day,u16 wday,u8 h,u8 m,u8 s}; view-safe
+clock_cache 0x008234B6 high data rtc_time_t software clock (ticked 1 s, resynced from /dev/rtc every minute)
+rtc_set 0x00D5E048 high void rtc_set(rtc_time_t t) by value in r0,r1,r2: writes /dev/rtc and refreshes cache
+rtc_sync_read 0x00D5DDBC high reads /dev/rtc into clock_cache
+get_fattime 0x00D5E00C high FatFs timestamp from clock_cache
+# --- display / power ---
+pstr_get_bright 0x00D32534 high u8: pstr_ctx+2 brightness 10..100
+pstr_set_bright 0x00D324FC high void (u32 pct 10..100): store, apply, NV "bright"
+backlight_set 0x00D5FF98 high void backlight_set(u32 pct): PWM ch3 duty, no NV write
+backlight_timer_cfg 0x00D1FB08 medium void (int enable, int seconds): arms soft timer "backlight" (screen off); settings in pstr_ctx+3/+4
+stimer_set 0x00D65708 high int stimer_set(const char *name, void (*cb)(), u32 period_ticks): create/modify named soft timer (15 slots)
+stimer_start 0x00D65810 high int stimer_start(const char *name): (re)start, resets count (use with "backlight" 0xC4B47C to keep screen on)
+stimer_del 0x00D65768 high int stimer_del(const char *name)
+stimer_state 0x00D658C8 high int stimer_state(const char *name): -1 unknown, 2 running
+bat_percent 0x00D655C8 high u8 bat_percent(void): 0..100 (u8 at 0x8234C5); used by status bar
+bat_info 0x008234C2 medium data battery state: +3 percent, +6 u16 voltage
+usb_status 0x00D663B0 high u8 usb_status(void): 0/1 none, 2..5 USB/charging states
+# --- settings store (PSMP) ---
+psm_get 0x00D8B114 high int psm_get(const char *name, void *buf, u32 len): >0 bytes read, <0 error; locked
+psm_set 0x00D8B128 high int psm_set(const char *name, const void *buf, u32 len): 0 ok; len < 0xFFFF and < store size/2; async save task
+nv_item_read 0x00D64B58 high int nv_item_read(int id, nv_req_t *r{u32 0; u32 value|void* buf; u32 len}): 0 ok
+nv_item_write 0x00D649B0 high int nv_item_write(int id, 0, u32 value_or_ptr, u32 len)
+# --- keys ---
+key_manager_process 0x00D1FC14 high void (u32 *key_event): key|event<<16; global key state machine
+key_inject 0x00D21B74 medium void key_inject(u32 key, u32 event): synchronous call into key manager (0x20 Vol+,0x36 Vol-; ev 0x30 short release)
+vol_key_hook_set 0x00D21B8C high void vol_key_hook_set(void (*fn)(u8 key, u8 event)): called for keys 0x20/0x36 before normal handling (key task)
+vol_key_hook_ptr 0x0081BAC4 high data current volume-key hook pointer
+vol_key_hook_stock 0x00D315E0 high stock hook (restarts screen-clock timer); restore 0xD315E1 on app exit
+pstr_sys_msg_process 0x00D32A7C high presenter handler for system/key/media messages; type 6 routes view events by pstr_ctx+0xC
+pstr_cur_page 0x00D326E0 high u8: pstr_ctx+0xC
+# --- heap / picture decoder (notes/album-art.md, checked against JpegDecInit 0xD34134 / jd_prepare) ---
+os_sleep_ms 0x00D1ACA4 medium void os_sleep_ms(u32 ms): vTaskDelay
+jd_prepare 0x00D34880 medium-high int jd_prepare(JDEC*/*0x120*/, in_fn, pool, sz_pool, dev /*JDEC+0x7C*/, int mode /*1 = skip APP1*/); 0 ok; width u16 +0x1C, height +0x1E
+jd_decomp 0x00D34DF0 medium-high int jd_decomp(JDEC*, int out(JDEC*, void *rgb565, u16 rect[4] l,r,t,b), u8 scale 0..3); RGB565 not byte-swapped
+# --- tasks (stock pic viewer: pic_init 0xD34414 / pic_release 0xD343B0) ---
+os_task_create 0x00D1AE94 high void *os_task_create(void (*fn)(void*), void *arg, const char *name, u32 prio /*pic task: 1*/, u32 stack /*pic task: 0x400*/); NULL on failure; wrapper 0xD1AD92 runs fn(arg), gives "finished" sem, then idles
+os_task_delete 0x00D1AF50 high void os_task_delete(void *t): waits (forever) for fn to return, deletes the task, frees t
+audio_list_count 0x00D221CC high u32 audio_list_count(u8 playlist): tracks in playlist type 0 all/1 artist/2 album/3 fav/4 records/5 folder via the media DB (DB mutex); 0 on error
+task_by_id 0x00D8A8B4 high void *task_by_id(u32 id): task descriptor (8 = MediaTask; its queue is at +0x28, 4 x 32 B)
+os_queue_send 0x00816C1E high int os_queue_send(void *queue, const void *msg, u32 timeout_ticks): 0 ok, -1 full/fail (audio_send_media_cmd uses timeout 0xFFFFFFFF)
+# --- media DB lists (notes/playlists.md; take the DB mutex: call from a worker task) ---
+db_audio_count 0x00D8CBBC high u32 db_audio_count(void): tracks in db_audio.db (playlist 0)
+db_audio_read_records 0x00D8CC34 medium int (u32 first, void *buf /*0x21E each: +0 path[0xFF], +0xFF name[0xFF]*/, u32 n): records read
+db_like_count 0x00D8D534 medium u32 db_like_count(u32 kind /*1 = favourites*/)
+db_like_paths 0x00D8D568 medium int (u32 kind, u32 first, char *buf /*0x1FE each: path[0xFF] name[0xFF]*/, u32 n)
+db_like_names 0x00D8D5BC medium int (u32 kind, u32 first, char *buf /*0xFF each*/, u32 n)
+db_like_test 0x00D8D610 medium int db_like_test(const char *path, u32 *mask /*bit n = in list n; bit 0 favourites*/): 0 ok
+db_like_modify 0x00D8D660 medium int db_like_modify(const char *path, int op /*+1 add to favourites, -1 remove*/)
+lv_tlsf_walk_pool 0x00D791F0 high (pool, walker, user): walker(ptr, size, used, user) per block; lv_mem_monitor passes get_pool(tlsf)=tlsf+0x53C and walker 0xD77AE3

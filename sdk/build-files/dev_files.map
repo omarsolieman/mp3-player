@@ -1,0 +1,207 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccjHpXjl.o
+ .data          0x00000000        0x0 /tmp/ccjHpXjl.o
+ .bss           0x00000000        0x0 /tmp/ccjHpXjl.o
+ .comment       0x00000000       0x3a /tmp/ccjHpXjl.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccjHpXjl.o
+ .text          0x00000000        0x0 /tmp/cck26BxW.o
+ .data          0x00000000        0x0 /tmp/cck26BxW.o
+ .bss           0x00000000        0x0 /tmp/cck26BxW.o
+ .text.tb_random
+                0x00000000       0x2c /tmp/cck26BxW.o
+ .text.tb_style_keypad
+                0x00000000       0x90 /tmp/cck26BxW.o
+ .rodata.tb_header.str1.1
+                0x00000000        0x2 /tmp/cck26BxW.o
+ .text.tb_header
+                0x00000000       0x4c /tmp/cck26BxW.o
+ .text.back_cb  0x00000000        0x4 /tmp/cck26BxW.o
+ .comment       0x00000000       0x3a /tmp/cck26BxW.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cck26BxW.o
+ .text          0x00000000        0x0 /tmp/cclfno3g.o
+ .data          0x00000000        0x0 /tmp/cclfno3g.o
+ .bss           0x00000000        0x0 /tmp/cclfno3g.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/cclfno3g.o
+ .text          0x00000000        0x0 /tmp/ccDBULhs.o
+ .data          0x00000000        0x0 /tmp/ccDBULhs.o
+ .bss           0x00000000        0x0 /tmp/ccDBULhs.o
+ .comment       0x00000000       0x3a /tmp/ccDBULhs.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccDBULhs.o
+ .text          0x00000000        0x0 /tmp/ccg3gPuy.o
+ .data          0x00000000        0x0 /tmp/ccg3gPuy.o
+ .bss           0x00000000        0x0 /tmp/ccg3gPuy.o
+ .ARM.attributes
+                0x00000000       0x20 /tmp/ccg3gPuy.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+APPFLASH         0x00c19000         0x001e3000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00c19000                        APP_FLASH_BASE = 0xc19000
+LOAD /tmp/ccjHpXjl.o
+LOAD /tmp/cck26BxW.o
+LOAD /tmp/cclfno3g.o
+LOAD /tmp/ccDBULhs.o
+LOAD /tmp/ccg3gPuy.o
+LOAD /home/temp/.local/opt/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/libgcc.a
+                0x00c19000                        APP_FLASH_BASE = DEFINED (APP_FLASH_BASE)?APP_FLASH_BASE:0xdc4000
+
+.text           0x00c19000     0x1370
+ *(.yp3_header)
+ .yp3_header    0x00c19000       0x14 /tmp/cck26BxW.o
+                0x00c19000                yp3_app_header
+ *(.text .text.*)
+ .text.lv_color_hex
+                0x00c19014       0x1e /tmp/ccjHpXjl.o
+ .text.cat      0x00c19032       0x22 /tmp/ccjHpXjl.o
+ .text.layout   0x00c19054      0x118 /tmp/ccjHpXjl.o
+ .text.show_error
+                0x00c1916c       0x2c /tmp/ccjHpXjl.o
+ .text.visible  0x00c19198       0x28 /tmp/ccjHpXjl.o
+ .text.fb_close
+                0x00c191c0       0x24 /tmp/ccjHpXjl.o
+ .text.label.constprop.0
+                0x00c191e4       0x30 /tmp/ccjHpXjl.o
+ .text.panel.constprop.0
+                0x00c19214       0x30 /tmp/ccjHpXjl.o
+ .text.render_page
+                0x00c19244       0xc8 /tmp/ccjHpXjl.o
+ .text.sanitize.isra.0
+                0x00c1930c       0x44 /tmp/ccjHpXjl.o
+ .text.list_refresh
+                0x00c19350      0x308 /tmp/ccjHpXjl.o
+ .text.page_down_cb
+                0x00c19658       0x40 /tmp/ccjHpXjl.o
+ .text.page_up_cb
+                0x00c19698       0x32 /tmp/ccjHpXjl.o
+ .text.files_back_cb
+                0x00c196ca       0x4e /tmp/ccjHpXjl.o
+ .text.list_cb  0x00c19718      0x254 /tmp/ccjHpXjl.o
+ .text.build    0x00c1996c      0x27c /tmp/ccjHpXjl.o
+ .text.reader_back_cb
+                0x00c19be8       0x3a /tmp/ccjHpXjl.o
+ .text.text_cb  0x00c19c22      0x1c4 /tmp/ccjHpXjl.o
+ .text.lv_color_hex
+                0x00c19de6       0x1e /tmp/cck26BxW.o
+ .text.ctx_get  0x00c19e04       0x14 /tmp/cck26BxW.o
+ .text.stop_app
+                0x00c19e18       0x10 /tmp/cck26BxW.o
+ .text.yp3_style_color
+                0x00c19e28        0x6 /tmp/cck26BxW.o
+ .text.yp3_style_num
+                0x00c19e2e        0x4 /tmp/cck26BxW.o
+ *fill*         0x00c19e32        0x2 
+ .text.go       0x00c19e34       0x20 /tmp/cck26BxW.o
+ .text.exit_cb  0x00c19e54        0xc /tmp/cck26BxW.o
+ .text.launch_cb
+                0x00c19e60       0x10 /tmp/cck26BxW.o
+ .text.root_deleted_cb
+                0x00c19e70       0x2a /tmp/cck26BxW.o
+ .text.tb_state
+                0x00c19e9a        0xc /tmp/cck26BxW.o
+                0x00c19e9a                tb_state
+ .text.tb_strlen
+                0x00c19ea6        0xe /tmp/cck26BxW.o
+                0x00c19ea6                tb_strlen
+ .text.tb_style_box
+                0x00c19eb4       0x82 /tmp/cck26BxW.o
+                0x00c19eb4                tb_style_box
+ .text.tb_button
+                0x00c19f36       0x54 /tmp/cck26BxW.o
+                0x00c19f36                tb_button
+ *fill*         0x00c19f8a        0x2 
+ .text.build_launcher
+                0x00c19f8c       0xe8 /tmp/cck26BxW.o
+ .text.switch_timer_cb
+                0x00c1a074       0x90 /tmp/cck26BxW.o
+ .text.app_main
+                0x00c1a104       0xb8 /tmp/cck26BxW.o
+ .text.tb_back_to_launcher
+                0x00c1a1bc        0x6 /tmp/cck26BxW.o
+                0x00c1a1bc                tb_back_to_launcher
+ .text.yp3_reply_entry
+                0x00c1a1c2        0x8 /tmp/cclfno3g.o
+                0x00c1a1c2                yp3_reply_entry
+ .text.yp3_reply
+                0x00c1a1ca       0x1a /tmp/ccDBULhs.o
+                0x00c1a1ca                yp3_reply
+ *(.rodata .rodata.*)
+ .rodata.show_error.str1.1
+                0x00c1a1e4      0x118 /tmp/ccjHpXjl.o
+                                 0x16 (size before relaxing)
+ .rodata.label.constprop.0.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                  0x1 (size before relaxing)
+ .rodata.render_page.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                 0x1e (size before relaxing)
+ .rodata.list_refresh.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                 0x3b (size before relaxing)
+ .rodata.list_cb.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                 0x2d (size before relaxing)
+ .rodata.build.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                 0x18 (size before relaxing)
+ .rodata.str1.1
+                0x00c1a2fc        0x0 /tmp/ccjHpXjl.o
+                                 0x5c (size before relaxing)
+ .rodata.CSWTCH.58
+                0x00c1a2fc       0x48 /tmp/ccjHpXjl.o
+ .rodata        0x00c1a344       0x18 /tmp/ccjHpXjl.o
+ .rodata.build_launcher.str1.1
+                0x00c1a35c        0x0 /tmp/cck26BxW.o
+                                  0xa (size before relaxing)
+                0x00c1a35c                        . = ALIGN (0x4)
+                0x00c1a35c                        __tb_apps_start = .
+ *(SORT_BY_NAME(.tb_apps.*))
+ .tb_apps.50    0x00c1a35c       0x14 /tmp/ccjHpXjl.o
+                0x00c1a35c                tb_app_files
+                0x00c1a370                        __tb_apps_end = .
+
+.glue_7         0x00c1a370        0x0
+ .glue_7        0x00c1a370        0x0 linker stubs
+
+.glue_7t        0x00c1a370        0x0
+ .glue_7t       0x00c1a370        0x0 linker stubs
+
+.vfp11_veneer   0x00c1a370        0x0
+ .vfp11_veneer  0x00c1a370        0x0 linker stubs
+
+.v4_bx          0x00c1a370        0x0
+ .v4_bx         0x00c1a370        0x0 linker stubs
+
+.iplt           0x00c1a370        0x0
+ .iplt          0x00c1a370        0x0 /tmp/ccjHpXjl.o
+
+.rel.dyn        0x00c1a370        0x0
+ .rel.iplt      0x00c1a370        0x0 /tmp/ccjHpXjl.o
+
+.data
+ *(.data .data.*)
+
+.igot.plt       0x00c1a370        0x0
+ .igot.plt      0x00c1a370        0x0 /tmp/ccjHpXjl.o
+
+.bss
+ *(.bss .bss.* COMMON)
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), apps must not use writable globals (use lv_mem_alloc state))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.attributes)
+ *(.comment)
+ *(.note*)
+OUTPUT(/home/temp/HomeServer/mp3-player/sdk/build-files/dev_files.elf elf32-littlearm)
+LOAD linker stubs

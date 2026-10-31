@@ -1,0 +1,116 @@
+# YP3 firmware (stock_yp3_2.0.40.bin) symbols. Format: name 0xADDR confidence note
+# Function addresses are WITHOUT the Thumb bit (call them with addr|1). Data entries are marked "data".
+# Flash is XIP at 0xC00000 + file offset. ROM = mask ROM at 0x0 (not in the dump).
+# --- ROM services (called directly by the app firmware) ---
+printf 0x000002B0 high ROM printf(fmt,...); used for all firmware logging (UART)
+strcpy 0x00000A32 medium ROM (upstream sl6801_sys.h)
+strlen 0x00000AA2 high ROM; used e.g. in pstr_tip to size message text
+strcmp 0x00000AB2 medium ROM (upstream sl6801_sys.h)
+memcpy 0x00000B2A high ROM memcpy(dst,src,n)
+memset 0x00000BAA high ROM memset(dst,c,n)
+memmove 0x00000C1E medium ROM (upstream)
+memcmp 0x00000C54 medium ROM (upstream)
+rom_malloc 0x00000C70 medium ROM malloc (upstream); app firmware does NOT use it, use os_malloc instead
+rom_free 0x00000C74 medium ROM free (upstream); see rom_malloc
+pvPortMalloc 0x00009D50 high ROM FreeRTOS heap alloc used by os_malloc/os_calloc
+vPortFree 0x00009E3C high ROM FreeRTOS heap free (pair of os_malloc / os_calloc / FatFs work buffers)
+xPortGetFreeHeapSize 0x00009E88 high ROM; os_malloc refuses sizes >= free size
+delay_ms 0x0000B764 medium ROM delay in ms (boot: 1,200,1000; firmware calls via thunk 0x0080D580 with 25)
+# --- boot loader (RAM copy, 0x81FBC0..0x82C4AB, file 0x60..0xC94B) ---
+boot_reset 0x00820000 high bootloader reset: zero bss, call boot_main
+boot_main 0x008204EC high chooses PC-update / SD-update / normal boot
+boot_load_firm 0x00820470 high reads FIRM header, copies loadLength bytes from flash FIRM+0x30+0x400 to loadToRam and jumps; NO CRC CHECK
+boot_read_headers 0x00820DA8 high reads boot header(0x60), partition table (hdr+0x20) and FIRM header (0x30)
+boot_flash_read 0x00820A64 high flash_read(dst_ram, flash_off, len)
+boot_sd_update 0x00827850 high 0:\update.up updater; the only place a CRC is compared ("crc cmp")
+# --- app firmware early init (RAM 0x804C00, file 0xE430) ---
+firm_reset 0x00804C40 high zero .bss 0x81A91C..0x86A2B8, SP=0x86A2B8, call firm_main
+firm_main 0x00805200 high clocks/heap/drivers init, starts tasks
+firm_copy_data 0x0080554C high copies .data+RAM code: flash 0x39470 -> RAM 0x80CC40, 0xDCDC bytes
+firm_flash_read 0x0080585C high flash_read(dst_ram, flash_off, len)
+heap_regions_init 0x00D85F80 medium registers extra heap region 0x870000 size 0x6000
+memset_ram 0x008114A0 high fast memset in RAM (.data code)
+# --- OS / memory ---
+os_malloc 0x00D1ABCC high void* os_malloc(size) -> pvPortMalloc with free-size check; free with vPortFree(0x9E3C)
+os_calloc 0x00D1AC00 high void* os_calloc(n,size) zeroed
+task_by_id 0x00D8A8B4 medium returns task descriptor (stride 0x58) by id: 2=ViewTask, 3=PreTask(presenter)
+snprintf_like 0x00DBF644 medium sprintf(buf, fmt, ...) (unbounded, newlib-style _svfprintf at 0xDBF864)
+strncpy 0x00DBF71C high strncpy(dst,src,n) with zero fill
+# --- FatFs (exFAT enabled, FSIZE_t = 64-bit, sizeof(FIL) ~0x254, use 0x260) ---
+f_open 0x00D97264 high FRESULT f_open(FIL*, const char* path, BYTE mode) ; paths like "0:\\dir\\file.txt"; mode 1 = FA_READ
+f_close 0x00D97734 high FRESULT f_close(FIL*)
+f_read 0x00D962F0 high FRESULT f_read(FIL*, void* buf, UINT btr, UINT* br)
+f_write 0x00D964AE high FRESULT f_write(FIL*, const void*, UINT, UINT*)
+f_lseek 0x00D966A6 high FRESULT f_lseek(FIL*, uint64 ofs) (64-bit offset in r2:r3)
+f_sync 0x00D97588 medium FRESULT f_sync(FIL*)
+f_opendir 0x00D96A5E high FRESULT f_opendir(DIR*, const char* path)
+f_closedir 0x00D96B3A high FRESULT f_closedir(DIR*)
+f_readdir 0x00D96B68 high FRESULT f_readdir(DIR*, FILINFO*) (fno==NULL rewinds)
+f_findnext 0x00D96BE8 high FRESULT f_findnext(DIR*, FILINFO*)
+f_findfirst 0x00D96C18 high FRESULT f_findfirst(DIR*, FILINFO*, const char* path, const char* pattern)
+f_mkdir 0x00D97766 medium FRESULT f_mkdir(const char*)
+# --- presenter (PreTask) page framework ---
+pstr_enter_page 0x00D319B0 high void pstr_enter_page(u16 from_page, u16 grp, u16 ctrl, u16 to_page): switch -> pstr_enter_pageN, pushes back stack
+pstr_backpage_pop 0x00D31930 high pops back-page stack (ctx 0x823939 +0x59 depth, 5-byte entries at +0xE)
+pstr_backpage_push 0x00D318B4 high pushes page on back stack (max 14)
+pstr_go_back 0x00D31E40 high pstr_go_back(cur_page, grp, ctrl): pop + pstr_enter_page
+pstr_view_ring_write 0x00D316A8 high queues a presenter->view message into the view ring (0x55AA header)
+pstr_send_msg_to_view 0x00D3172C high notifies ViewTask (cmd 0x20B) that ring has data
+pstr_cmd_view 0x00D317F0 medium sends cmd 0x20B sub=param to ViewTask
+pstr_start_view 0x00D31850 medium sends cmd 0x20B sub 6 with para
+pstr_tip 0x00D32000 high pstr_tip(int type, const char* text): toast/tip popup via view
+lang_str 0x00D44DEC high const char* lang_str(int id): localized string (id 1 Music, 2 Ebook, 0x31 No Ebooks Detected)
+lang_get 0x00D31FC8 medium current language index (0 en,1 zh,2 fr,3 de,4 it,5 es)
+pstr_page1_process 0x00D24458 high main menu presenter: handles taps (ctrl 0..10) -> pstr_enter_page
+pstr_enter_page1 0x00D24910 high enter main menu (home)
+page1_ebook_build_cb 0x00D24344 medium after DB build: enter ebook list page (pstr_enter_page(1,2,1,0xC))
+pstr_enter_page12 0x00D25458 high enter ebook list (page 0xC)
+pstr_page12_process 0x00D25290 high ebook list presenter; grp1 evt 0x14/0x15 -> pstr_go_back
+page12_set_view_index 0x00D250AC medium
+page12_set_view_selected 0x00D25148 medium
+page12_set_view_label 0x00D251A8 medium
+pstr_enter_page2 0x00D26A54 medium music menu
+pstr_enter_page13 0x00D25828 medium ebook reader
+pstr_ebook_para_init 0x00D238F8 high returns number of ebooks (DB), used by Ebook menu entry
+pstr_ebook_get_cur 0x00D23554 high current ebook index
+pstr_ebook_count 0x00D23560 medium total ebooks
+pstr_ebook_set_cur_ebook 0x00D2356C medium
+pstr_ctx 0x00823939 high data presenter state (packed): +0xC cur page, +0xD prev page, +0x59 back depth, +0x5A param, +0x66 flag
+main_menu_tbh_table 0x00D244C4 high data TBH table (11 u16) for main menu ctrl 0..10 in pstr_page1_process
+# --- view (ViewTask, LVGL context) ---
+view_ctx_ptr 0x0081CA78 high data pointer to view context; ctx+0x30 lv_group, ctx+(0x24+page)*4 per-page state (freed with lv_mem_free on page leave)
+view_page_create 0x00D47940 high int view_page_create(page): clean + switch -> page_*_create, then view_icon_create
+view_clean_all_objs 0x00D477C8 high deletes previous page objects, frees per-page state
+view_icon_create 0x00D47554 medium status bar icons on top layer
+view_page_msg_analysis 0x00D47CA4 high dispatches presenter messages by msg->page via table 0xD47D8C
+view_page_reply_table 0x00D47D8C high data 0x50 x u32 code pointers (page 1..0x50) used by ldr pc
+view_send_to_pstr 0x00D47330 high void view_send_to_pstr(u16 page, u16 grp, u16 ctrl, u16 event): view->presenter event
+view_send_raw 0x00D472CC medium posts 0x14-byte event to PreTask queue
+watch_view_task 0x00D1B4EC medium ViewTask main
+view_title_bar 0x00D45320 medium creates title bar container on screen
+view_back_btn 0x00D46D8C medium creates back button in title bar (event cb param)
+view_layer_top 0x00D46EFA medium lv_disp_get_layer_top(lv_disp_get_default())
+page_home_create 0x00D51494 high view page 1
+page_ebook_list_create 0x00D4E044 high view page 0xC: lv_mem_alloc(0x50) state at ctx+0xC0, 5 rows + back btn
+page_ebook_list_event_cb 0x00D4DFA8 high back btn SHORT_CLICKED -> view_send_to_pstr(0xC,1,0,0x15)
+page_ebook_list_event_reply 0x00D4E440 high reply for page 0xC; returns if ctx+0xC0 == NULL; type1 -> page change
+page_ebook_list_scr_process 0x00D4E24C medium type1 sub2 -> view_page_create(msg+0xC)
+page_ebook_read_create 0x00D4EADC medium view page 0xD
+# --- LVGL helpers seen here (see lvgl_auto.txt for the full LVGL map) ---
+lv_disp_get_default 0x00D7629C medium
+lv_disp_get_scr_act 0x00D667DC high
+lv_disp_get_hor_res 0x00D762A8 medium
+lv_disp_get_ver_res 0x00D762D0 medium
+lv_mem_alloc 0x00D77B8C high
+lv_mem_free 0x00D77B20 high lv_tlsf_free wrapper
+lv_event_get_target 0x00D669E8 high
+lv_event_get_code 0x00D669EC high
+lv_obj_del 0x00D6CD14 high
+# --- data ---
+lang_tables 0x00D44E34 high data 6 pointers to string-pointer tables (en 0xC535BC, zh 0xC52F0C, fr 0xC53914, de 0xC53264, it 0xC53C6C, es 0xC53FC4)
+partition_table 0x00C0D000 high data file 0xD000: {count,?,ver} + 16-byte entries {name,off,len,crc16}
+# Self-contained fmt_txt fonts (stock callbacks 0xD75FDD/0xD75FAD), characters "-./0123456789:" only
+yp3_font_digits_12 0x00CBBAF4 high data line_height 12
+yp3_font_digits_21 0x00CBC1A0 high data line_height 21
+f_unlink 0x00D96DC2 medium-high FRESULT f_unlink(const char *path): FR_DENIED(7) for read-only / non-empty dir (checks as ff.c)
+f_rename 0x00D96ECC medium-high FRESULT f_rename(const char *old, const char *new)
