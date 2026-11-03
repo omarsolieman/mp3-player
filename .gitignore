@@ -4,3 +4,4 @@ __pycache__/
 vault.bin
 *vault*.bin
 .env
+!tools/vault.sample.bin

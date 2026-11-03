@@ -1,0 +1,1 @@
+Sample vault: tools/vault.sample.bin, passphrase `demo1234`. Entries: TOTP "Example (test secret)" with the public test secret JBSWY3DPEHPK3PXP (check codes at any TOTP site), and a fake password for example.com. Copy it to the card as vault.bin to try the Vault app; make your own with `python3 tools/vault.py create`.
